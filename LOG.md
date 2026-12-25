@@ -1,0 +1,27 @@
+# Findings and corrections
+
+## 2026-12-25 UTC · First cross-checks
+
+### Correction to the proposed carbon-dwarf triple
+
+The faint star 12.36 arcseconds from Gaia 5746989086150710656 already appears with it in Gaia DR4 GBMS group 3118951. Their published R ratio is 0.0014725663. The other distant member of the catalogue group has a very different parallax and R near 0.98. The catalogue grouping alone does not count the stars in the close orbit. Withdraw the suggestion that the wide pair is new.
+
+A fit to 50 of the 67 usable Gaia visits predicts the last 17 at about 0.14 mas RMS. A five-parameter fit gives 1.56 mas RMS on the same visits. The orbit is about 485 days. The carbon classification and the identity of the inner companion still require separate evidence.
+
+### ES 1056
+
+The 0.71078-day component is a spectroscopic binary with strong orbital brightness variation. A grazing eclipse and ellipsoidal variation need care. The 6.63472-day component shows two velocity tracks. Fitting the absolute separation of the two lines and leaving one epoch out gives 4.82 km/s RMS across 12 visits. A constant separation estimated by the training median gives 23.52 km/s RMS. The second component also has an approximately 1,121-day astrometric orbit. Its center velocity is consistent with the direction of the predicted long orbit, subject to the small sample and spectral blending.
+
+### TIC 45523745 and TIC 45523742
+
+The brighter binary has a 2.399-day orbit within a 904-day astrometric orbit. The published Gaia mass table already uses a multiple-star interpretation. The predicted light-travel delay reduces the scatter of the nine TESS sector median primary eclipse times from 136 s to 24 s after fitting an epoch and a constant period. The corresponding change for secondary eclipses is 139 s to 30 s. There are four independent observing seasons at most. A quadratic timing model is competitive in some tests.
+
+The other binary cycles every 0.243 days. Gaia lists +101.45 ± 15.82 km/s for this faint neighbor and −5.20 ± 2.34 km/s for the brighter source. A stationary difference this large would rule out binding. The faint estimate has outlier probability 0.74, all 38 individual velocity fields are missing, and several spectral shifts fit. Keep the wide association provisional.
+
+### Original red star
+
+There are 32 Gaia RVS epoch spectra, each extremely noisy. A calcium-triplet scan allowing both astrometric signs did not recover a reliable velocity. Randomizing the signs of the epoch contributions gave an equal or larger maximum in 2,401 of 4,096 trials. The other carbon candidate gives a peak near its catalogued 76 km/s in the same procedure. These spectra cover only 846–870 nm and cannot establish a dwarf S classification.
+
+### Search in progress
+
+The input Gaia DR4 eclipsing-binary table has 2,392,500 distinct source IDs. Coverage, selection, prior-art checks, follow-up, and rejected alternatives are being recorded as the analysis proceeds. This is a targeted validation exercise, with no estimate of the Galactic frequency of these systems.

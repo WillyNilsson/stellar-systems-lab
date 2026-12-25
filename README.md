@@ -1,0 +1,25 @@
+# Stellar systems lab
+
+An observing notebook built from public survey data. This is exploratory, AI-assisted work. The aim is to find stellar systems whose architecture can be tested using measurements already in the archives. Claims of priority need separate checks.
+
+## Where to start
+
+* [Findings and corrections](LOG.md) records supporting evidence, challenges, and what changed.
+* [Source index](SOURCES.md) links to the surveys and tables.
+* [Initial measurements](data/results/) include the orbit fits, eclipse timings and velocity tests. The candidate numbers used in filenames are local row labels. Use the Gaia identifiers below to find each star.
+
+| Local row | Gaia source IDs | Working interpretation |
+|---|---|---|
+| 86 | 406105650512072064 and 406105650514254080 | ES 1056, a possible five-star system. One pair has two resolved velocity components. |
+| 96 | 5316825163457537024 and 5316819287942275072 | Strong evidence for a triple near a second binary. The larger association remains uncertain. |
+| 105 | 5081507306911690624 and 5081507306913169664 | Two spatially resolved eclipsing binaries with similar sky motions. |
+| 94 | 6223509321026759680 and 6223509321026759808 | Another pair of eclipse clocks on separate sources. |
+| 200 | 281118941103870336 and 281118945399568896 | Two nearby short-period binaries in a known visual double. |
+| Carbon candidate | 5746989086150710656 and 5746989086150707200 | Likely hierarchical system. **The wide pair is already catalogued.** |
+| Original red star | 987859623590422784 | An orbit is well supported. The chemistry and companion type remain uncertain. |
+
+No novelty claim follows from an unsuccessful name search. Two sources sharing sky motion and parallax need not be gravitationally bound. A Gaia catalogue fit and a refit of the same observations count as one data source.
+
+## Repository practice
+
+Record the result, its limits and its provenance together. Keep unsuccessful tests that change the interpretation. Link to large upstream archives, and include small tables, scripts and derived measurements for reproducibility. Do not commit credentials, personal correspondence or environment files.
