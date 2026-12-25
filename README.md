@@ -23,3 +23,9 @@ No novelty claim follows from an unsuccessful name search. Two sources sharing s
 ## Repository practice
 
 Record the result, its limits and its provenance together. Keep unsuccessful tests that change the interpretation. Link to large upstream archives, and include small tables, scripts and derived measurements for reproducibility. Do not commit credentials, personal correspondence or environment files.
+
+## Analysis notes
+
+* [Original red star and mass discrepancy](reports/Findings.md)
+* [New narrow-band spectroscopy check](reports/original-RVS.md)
+* [Reproduction guide](analysis/README.md) and [input manifest](data/provenance.csv)

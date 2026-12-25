@@ -1,0 +1,8 @@
+ID -2 32 SNR approx [0.068 0.216 0.346 1.174] velocity -23.84929947362624 2.2255342443665924
+maxima [-240 -238 -242] [2.52 2.51 2.51] null >= max 2401 / 4096 null q95 3.83
+halves [(np.int64(-176), np.float64(2.9), np.float64(0.78)), (np.int64(-240), np.float64(2.78), np.float64(2.78))]
+halves [(np.int64(-476), np.float64(2.67), np.float64(1.96)), (np.int64(-240), np.float64(1.61), np.float64(1.61))]
+ID -1 32 SNR approx [0.331 0.744 1.077 4.17 ] velocity -12.305687253319514 12.07827372498935
+maxima [76 68 86] [6.4  6.42 6.13] null >= max 0 / 4096 null q95 3.94
+halves [(np.int64(-358), np.float64(2.94), np.float64(2.8)), (np.int64(72), np.float64(6.24), np.float64(6.22))]
+halves [(np.int64(56), np.float64(5.25), np.float64(4.85)), (np.int64(76), np.float64(4.43), np.float64(4.22))]
