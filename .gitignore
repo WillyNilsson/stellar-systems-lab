@@ -17,3 +17,6 @@ survey/figures/
 
 analysis/eso/rebuilt/
 analysis/eso/*.fits.Z
+
+analysis/roman/*.asdf
+analysis/roman/rebuilt/

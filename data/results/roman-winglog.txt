@@ -1,0 +1,5 @@
+A unflagged wing median in and outside band, correlation with full 835-1700 [18.883  0.111  0.975]
+intervals with core flagged JUMP_DET 191 of 191
+B unflagged wing median in and outside band, correlation with full 835-1700 [15.134  0.019  0.983]
+intervals with core flagged JUMP_DET 190 of 190
+maximum relative spread between aperture medians 0.00903

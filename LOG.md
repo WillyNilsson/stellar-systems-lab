@@ -69,3 +69,7 @@ Using [81 nearly simultaneous measurements](reports/orbit-checks.md), subtractin
 ## 2026-12-26 UTC · Dark companion model and archive coverage
 
 The [carbon dwarf mass test](reports/carbon-mass.md) gives 0.58 solar masses for a dark companion at the assumed primary mass. A single ordinary star on the adopted sequence falls short of the observed photocentre motion. A more complex multiple or changed luminosity assumptions could mimic it. The GALEX catalogue gap does not rule out a hot companion. MAST also returned a Roman commissioning record for this field, checked separately on the detector.
+
+## 2026-12-26 UTC · Two infrared spectra in Roman commissioning data
+
+We recovered [separate traces](reports/roman.md) in the 149 s WFI14 prism exposure on November 12. Their central columns differ by 0.21 and 0.24 pixel from predictions using other field sources. Four field controls were serious mismatches. Some central pixels in every spectral row carry jump flags. The signal survives a check on the unflagged wings. We retain the count profiles with an approximate wavelength scale and make no abundance or white-dwarf claim from them.

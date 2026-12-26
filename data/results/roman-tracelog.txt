@@ -1,0 +1,7 @@
+37 candidates for field calibration, within 1 3 & 10 px LOO 32 33 33
+A predicted x,y (WCS) direct [ 140.949 3919.16 ] direct peak 141 3919 WCS prism [ 140.094 3919.306]
+ predicted + fitted trace x and offset [58.409 58.619  0.211] ends [3832.724 4023.535] length 190.81
+ median count / err 156.81 bad rows 3 saturated 0 jump-tagged core rows 191 of 191
+B predicted x,y (WCS) direct [ 248.3   3909.392] direct peak 248 3909 WCS prism [ 247.444 3909.535]
+ predicted + fitted trace x and offset [166.833 167.073   0.24 ] ends [3823.988 4013.922] length 189.93
+ median count / err 142.0 bad rows 8 saturated 0 jump-tagged core rows 190 of 190

@@ -4,6 +4,8 @@
 
 ![Two astrometric fits and two observed spectra](../figures/carbon-pair.png)
 
+[Roman infrared spectra of both stars](roman.md) add a separate observation of the two wide components. The inner companions remain unresolved.
+
 ## What is identified
 
 **A, 2MASS J16245138+4504262.** [Roulston et al. (2025)](https://doi.org/10.3847/1538-4357/adba53) list a FAST observation on 2024 May 6 with visual score **5**, defined as a bona fide carbon star. Search [the original table](https://content.cld.iop.org/journals/0004-637X/982/2/184/revision1/apjadba53t2_mrt.txt) or [the local excerpt](../analysis/xp/fast-subset.txt) for 1406625501955834368. This is stronger than the XGBoost score of 0.999 and the random forest score of 0.67. The source has absolute G about +7.15 using its Gaia orbit parallax before correcting for extinction and parallax bias. Its luminosity supports a dwarf. The [public FAST HATS archive](https://oirsa.cfa.harvard.edu/hats/) covers 1994–2019. We used the paper's classification and did not independently inspect the 2024 FAST spectrum.

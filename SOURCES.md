@@ -30,3 +30,8 @@ The [row 591 excerpt](analysis/prior/islam591.csv) is from Md Rashadul Islam (20
 ## Earlier time series
 
 [NASA Exoplanet Archive / SuperWASP DR1](https://exoplanetarchive.ipac.caltech.edu/docs/SuperWASPMission.html) provides both time series and their [processing notes](https://exoplanetarchive.ipac.caltech.edu/docs/SuperWASPProcessing.html). The [reanalysis](reports/superwasp.md) links to the original tables.
+
+## Carbon pair, ultraviolet checks and Roman spectra
+
+* The [stellar sequence](https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt) and [2MASS measurements](analysis/q/carbon1tmass) are documented in the [mass calculation](reports/carbon-mass.md).
+* MAST provides [two WFI14 files](data/roman-raw.csv) from programme 1022. [Roman extraction](reports/roman.md) gives detector geometry and caveats. Technical curves from NASA's [Roman technical information](https://github.com/RomanSpaceTelescope/roman-technical-information) include field-centre dispersion, WFI14 edge wavelengths and effective area, released under [CC0](analysis/roman/NASA-CC0.txt).

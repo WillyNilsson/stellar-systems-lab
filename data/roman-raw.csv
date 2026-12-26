@@ -1,0 +1,3 @@
+analysis_path,bytes,sha256,public_url
+roman/prism.asdf,209085671,bc90f3c053961a32a1103773e10b6831e0442be56a18978ad72d9bf6555e7159,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r0102209015001001001_0001_wfi14_prism_cal.asdf
+roman/f158.asdf,207138543,d743691757b5a4b288eef66f2c49d93a3e5dd8060d2e2e87db67182cfaed3dc8,https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r0102209016001001001_0001_wfi14_f158_cal.asdf
