@@ -29,3 +29,7 @@ The input Gaia DR4 eclipsing-binary table has 2,392,500 distinct source IDs. Cov
 ## 2026-12-26 UTC · Spectral check on the possible five-star system
 
 The 6.635-day orbit predicts the other 19 spectra of ES 1056 B. When we use the common shift of the two sets of lines to test the long orbit, the 19-visit set favors 0.94 of the predicted scale, while the full set favors 0.67. Gaia's attempted combined fit failed. See the [complete test and limitations](reports/ES-1056.md). The visual pair and several component measurements already existed.
+
+## 2026-12-26 UTC · A stronger carbon lead
+
+The [new carbon pair](reports/carbon-pair.md) combines a published FAST identification, a clean DESI stellar spectrum of the known wide neighbour and two Gaia orbit fits. The primary's period is stable. The neighbour's is sensitive to the time span, and the alleged DESI galaxy classification comes from a record with no accepted exposures. Both adverse results are retained. The [first carbon candidate](reports/carbon-triple.md) lacks FAST confirmation. Of 44 labelled comparisons at similar colour, 42 were already carbon stars before we matched the spectral features.

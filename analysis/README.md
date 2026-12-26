@@ -28,3 +28,12 @@ Quoted RMS values are descriptive. A held-out season is one group of adjacent se
 ## ES 1056 spectroscopy
 
 Run `python3 doubletest.py` followed by `python3 outertest.py` and `python3 esfig.py`. The figure is written to analysis/figures. The small observational data are included. See the velocity report for the distinction between the 12 training spectra and 19 test spectra.
+
+## Carbon candidates
+
+* `python3 carbontest.py` refits Gaia epoch series for three carbon pairs, then tests held-out intervals and shared-scan residuals. The most useful table is carbonsplits.csv. The two controls labelled 86 and 96 are from the eclipse search.
+* `python3 cphysics.py` computes projected velocities, distances, photocentre mass functions, estimated velocity excursions and the calcium-line diagnostics.
+* `python3 mwsread.py` checks the three small DESI Milky Way Survey FITS tables against the archive SHA256 files and extracts the rows for the neighbour. `python3 cfig.py` draws the summary from the two Gaia series, calibrated XP flux and extracted DESI spectrum.
+* `python3 xptest.py` runs the DR3 comparison from the saved flux arrays. `python3 xpcolor.py` repeats it within colour windows and calibrates the newer DR4 XP files. The targets in the near-neighbour search are preselected carbon candidates. The comparison is not representative of the general sky.
+* `../data/carbon-sources.csv` lists upstream URLs for the larger files. The DESI raw files total about 1.05 GB. If downloaded into the ex directory with their listed filenames, `python3 desiread.py` re-extracts the two targets. With the DR3 coefficient batches in xp/ and tri/target.csv restored from the same manifest, `python3 xptest.py --recalibrate` regenerates the comparison spectra. Local copies of the archive inputs are preferable to repeatedly downloading them.
+* Source codes C0 or carbon0 refer to the first carbon candidate (5746989086150710656). C1 is the FAST-confirmed 1406625501955834368 pair. C2 is the 5540535956775983488 pair. C3 is a control with primary 638720258924666368. The signatures of curves fitted to C3 are not interpreted as detections.

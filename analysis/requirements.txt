@@ -5,3 +5,4 @@ astropy
 matplotlib
 pyarrow
 requests
+GaiaXPy==3.0.0

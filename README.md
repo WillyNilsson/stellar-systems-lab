@@ -4,6 +4,9 @@ An observing notebook built from public survey data. This is exploratory, AI-ass
 
 ## Where to start
 
+* [A carbon dwarf in a possible four-star system](reports/carbon-pair.md)
+* [Correction and follow-up on the first candidate](reports/carbon-triple.md)
+
 * [Findings and corrections](LOG.md) records supporting evidence, challenges, and what changed.
 * [Source index](SOURCES.md) links to the surveys and tables.
 * [Initial measurements](data/results/) include the orbit fits, eclipse timings and velocity tests. The candidate numbers used in filenames are local row labels. Use the Gaia identifiers below to find each star.
@@ -15,6 +18,7 @@ An observing notebook built from public survey data. This is exploratory, AI-ass
 | 105 | 5081507306911690624 and 5081507306913169664 | Two spatially resolved eclipsing binaries with similar sky motions. |
 | 94 | 6223509321026759680 and 6223509321026759808 | Another pair of eclipse clocks on separate sources. |
 | 200 | 281118941103870336 and 281118945399568896 | Two nearby short-period binaries in a known visual double. |
+| Carbon pair C1 | 1406625501955834368 and 1406625536315572608 | A FAST-confirmed carbon dwarf in a possible four-star system. |
 | Carbon candidate | 5746989086150710656 and 5746989086150707200 | Likely hierarchical system. **The wide pair is already catalogued.** |
 | Original red star | 987859623590422784 | An orbit is well supported. The chemistry and companion type remain uncertain. |
 

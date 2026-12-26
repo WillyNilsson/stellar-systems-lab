@@ -8,3 +8,7 @@
 * [GAMS ES 1056 component](https://gams-triage.org/object/406105650514254080/), [GAMS TIC 45523745](https://gams-triage.org/object/5316825163457537024/), [GAMS carbon candidate](https://gams-triage.org/object/5746989086150710656/), [GAMS original target](https://gams-triage.org/object/987859623590422784/)
 
 The named projects produced the observations. They have not endorsed the interpretations here. Consult each archive's terms and acknowledgement instructions for use in publications.
+
+## Carbon and DESI sources
+
+The [FAST score definitions and source rows](https://content.cld.iop.org/journals/0004-637X/982/2/184/revision1/apjadba53t2_mrt.txt) are from Roulston et al. (2025). [DESI DR1](https://data.desi.lbl.gov/doc/releases/dr1/) and the [Milky Way Survey stellar-parameter catalogue](https://data.desi.lbl.gov/doc/releases/dr1/vac/mws/) provide spectroscopy of the neighbouring K star. See [DESI acknowledgments](https://www.desi.lbl.gov/acknowledgments/) for attribution and collaboration credits. Credit ESA/Gaia/DPAC and [GaiaXPy](https://gaiaxpy.readthedocs.io/) for the XP spectra and calibration.

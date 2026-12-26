@@ -1,0 +1,11 @@
+rvco  SUCCESS  RVS_WARN   VRAD  VRAD_ERR     TEFF  TEFF_ERR  LOGG  LOGG_ERR  ALPHAFE  ALPHAFE_ERR    FEH  FEH_ERR  VSINI      SN_R
+    True         0 10.129     0.404 4001.581     12.28 4.664      0.03    0.172        0.014 -0.408    0.012   0.01 39.426998
+rvep  EXPID  SUCCESS  RVS_WARN  VRAD  VRAD_ERR     TEFF  TEFF_ERR  LOGG  LOGG_ERR  ALPHAFE  ALPHAFE_ERR    FEH  FEH_ERR  VSINI   SN_R
+ 87124     True         0 8.946     0.907 4085.463    19.708 4.701     0.078    0.243        0.029 -0.420    0.026   0.01 16.800
+ 87717     True         0 9.390     0.679 3979.680    13.204 4.684     0.048    0.168        0.021 -0.398    0.021   0.01 23.075
+ 87829     True         0 9.725     0.567 4018.298    20.000 4.648     0.045    0.173        0.022 -0.401    0.016   0.01 27.005
+spco  SUCCESS   TEFF  LOGG  ALPHAFE    FEH BESTGRID  RV_ADOP  RV_ERR  SNR_MED
+       1 4056.1 4.285    0.182 -0.405 s_rdesi1    9.954   0.388   32.288
+AUX ['p', 'e'] (1, 10)
+(chararray(['[Fe/H]', '[a/Fe]', 'log10micro', 'Teff', 'logg'], dtype='<U10'), chararray(['Fe', 'Ca', 'C', 'Mg', 'Si', 'Na', 'Cr', 'Ni', 'Al', 'Ti'],
+          dtype='<U2')) [-1.14 -0.18 -0.82 -0.6  -0.09 -0.82  0.76 -0.88 -1.33 -0.15]
