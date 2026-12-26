@@ -6,7 +6,7 @@ authors:
     given-names: Willy
 repository-code: "https://github.com/WillyNilsson/stellar-systems-lab"
 type: software
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-26"
 license: MIT
 keywords:
@@ -14,4 +14,4 @@ keywords:
   - eclipsing binaries
   - carbon dwarfs
   - Gaia
-doi: 10.5281/zenodo.25644941
+doi: 10.5281/zenodo.25644940

@@ -84,36 +84,37 @@ def best():
  assert abs(chis(fixed(w,f))-chis(r))<.001
  return q,f,chis(r),w,z
 allrows=idx>=0
-print('sample P e f M2(.17907) M2(.25) chi2')
-for name,which in [('joint',allrows),('Gaia',ga),('no_PS1',~((idx>=ng)&(idx<ng+12))),('no_ZTF',~((idx>=ng+12)&(idx<ng+28))),('no_2MASS',~((idx>=ng+28)&(idx<ng+30)))]+[('omit_'+str(j),~(ga&(np.floor(t)==j))) for j in range(2014,2020)]:
- choose(which)
- q,f,ch,w,z=best()
- print(name,*np.round([*q[:2],f,m2(f),m2(f,.25),ch],4))
- if name=='Gaia':
-  # predict ground positions with survey offset and drift priors only
-  prediction=np.c_[L,orbitcols(q)]@z
-  choose(ground)
-  print('ground residual chi2 for Gaia-only orbit',chis(linear(L[:,5:],y-prediction)[0]),'vs ground-only straight',chis(linear(L)[0]))
-  choose(ga)
-  H=L
-  for k in range(1,5):
-   if k>1:H=np.c_[H,a*(t-2017.5)**k,b*(t-2017.5)**k]
-   print('Gaia polynomial degree',k,chis(linear(H)[0]))
-groups=np.cumsum(np.r_[True,np.diff(np.sort(t[ga]))>2/365.25])[np.argsort(np.argsort(t[ga]))]
-for gr in [np.arange(ng),groups]:
- ms=[]
- for j in np.unique(gr):
-  keep=allrows.copy();keep[:ng]=gr!=j;choose(keep)
-  q,f,ch,w,z=best();ms.append(m2(f))
- print('deletions',len(ms),'range',min(ms),max(ms))
-for name,which,inflate in [('joint',allrows,1),('Gaia',ga,1),('double',allrows,2),('omit2015',~(ga&(np.floor(t)==2015)),1),('omit2014_15',~(ga&(t<2016)),1)]:
- choose(which,inflate);q,f,ch,w,z=best()
- print('profile',name,'best chi2',round(ch,3),'M1 M2 delta_chi2 period e')
- for m,M in [(.17907,.6),(.17907,1),(.17907,1.2),(.17907,1.3),(.17907,1.4),(.17907,1.5),(.25,1.2),(.25,1.4),(.25,1.5),(.11028,1)]:
-  F=M**3/(M+m)**2
-  R=[]
-  for start in [w,np.r_[10,.82,2015.9,w[3:]],np.r_[45,.95,2015.96,w[3:]]]:
-   fit=least_squares(lambda x:fixed(x,F),start,bounds=([5,.001,2014,-10,-1,-10],[150,.997,2018,10,1,10]),x_scale='jac',max_nfev=250)
-   R.append((2*fit.cost,*fit.x[:2]))
-  c,P,e=min(R)
-  print(m,M,*np.round([c-ch,P,e],3))
+if __name__=='__main__':
+ print('sample P e f M2(.17907) M2(.25) chi2')
+ for name,which in [('joint',allrows),('Gaia',ga),('no_PS1',~((idx>=ng)&(idx<ng+12))),('no_ZTF',~((idx>=ng+12)&(idx<ng+28))),('no_2MASS',~((idx>=ng+28)&(idx<ng+30)))]+[('omit_'+str(j),~(ga&(np.floor(t)==j))) for j in range(2014,2020)]:
+  choose(which)
+  q,f,ch,w,z=best()
+  print(name,*np.round([*q[:2],f,m2(f),m2(f,.25),ch],4))
+  if name=='Gaia':
+   # predict ground positions with survey offset and drift priors only
+   prediction=np.c_[L,orbitcols(q)]@z
+   choose(ground)
+   print('ground residual chi2 for Gaia-only orbit',chis(linear(L[:,5:],y-prediction)[0]),'vs ground-only straight',chis(linear(L)[0]))
+   choose(ga)
+   H=L
+   for k in range(1,5):
+    if k>1:H=np.c_[H,a*(t-2017.5)**k,b*(t-2017.5)**k]
+    print('Gaia polynomial degree',k,chis(linear(H)[0]))
+ groups=np.cumsum(np.r_[True,np.diff(np.sort(t[ga]))>2/365.25])[np.argsort(np.argsort(t[ga]))]
+ for gr in [np.arange(ng),groups]:
+  ms=[]
+  for j in np.unique(gr):
+   keep=allrows.copy();keep[:ng]=gr!=j;choose(keep)
+   q,f,ch,w,z=best();ms.append(m2(f))
+  print('deletions',len(ms),'range',min(ms),max(ms))
+ for name,which,inflate in [('joint',allrows,1),('Gaia',ga,1),('double',allrows,2),('omit2015',~(ga&(np.floor(t)==2015)),1),('omit2014_15',~(ga&(t<2016)),1)]:
+  choose(which,inflate);q,f,ch,w,z=best()
+  print('profile',name,'best chi2',round(ch,3),'M1 M2 delta_chi2 period e')
+  for m,M in [(.17907,.6),(.17907,1),(.17907,1.2),(.17907,1.3),(.17907,1.4),(.17907,1.5),(.25,1.2),(.25,1.4),(.25,1.5),(.11028,1)]:
+   F=M**3/(M+m)**2
+   R=[]
+   for start in [w,np.r_[10,.82,2015.9,w[3:]],np.r_[45,.95,2015.96,w[3:]]]:
+    fit=least_squares(lambda x:fixed(x,F),start,bounds=([5,.001,2014,-10,-1,-10],[150,.997,2018,10,1,10]),x_scale='jac',max_nfev=250)
+    R.append((2*fit.cost,*fit.x[:2]))
+   c,P,e=min(R)
+   print(m,M,*np.round([c-ch,P,e],3))

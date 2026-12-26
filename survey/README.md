@@ -1,6 +1,6 @@
 # An all-sky search for pairs of eclipsing-binary candidates
 
-The tighter screen found **96 pairs of separate Gaia sources with distinct periods**. Fifty-nine match a previous wide-binary catalogue at both positions. The other 37 need individual historical checks. Many of the component stars were previously known. Two matching periods can still be aliases, contaminants or stellar variability unrelated to eclipses.
+The tighter screen found **96 pairs of separate Gaia sources with distinct periods**. Fifty-nine match a previous wide-binary catalogue at both positions. The [extended check](follow-up.md) adds 22 Gaia resolved-pair entries and tests a stricter 35-pair subset. Many of the component stars were previously known. Two matching periods can still be aliases, contaminants or stellar variability unrelated to eclipses.
 
 ![Projected separations, relative speeds and comparison fields](../figures/sky-search.png)
 

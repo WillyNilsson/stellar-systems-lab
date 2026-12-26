@@ -1,0 +1,1 @@
+{"checks":[{"run":"verify_carbon.py","timeout_seconds":120},{"run":"verify_clocks.py","timeout_seconds":45},{"run":"verify_survey.py","timeout_seconds":45}]}

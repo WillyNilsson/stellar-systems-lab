@@ -2,7 +2,14 @@
 
 **Research snapshot · 26 December 2026 UTC.** Public observations of rare stellar systems, with positive results, failed tests and corrections. This is exploratory, AI-assisted work. No system here is claimed as a first discovery.
 
-**[Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25644941)** · [All archived versions](https://doi.org/10.5281/zenodo.25644940) · [Plan for the next tests](reports/test-plan.md)
+**[Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25644941)** · [All archived versions](https://doi.org/10.5281/zenodo.25644940) · [Test plan](reports/test-plan.md)
+
+## Follow-up results
+
+* [Orbit and light tests](reports/challenges.md). The carbon neighbour clears the full drift test and fails the early one. A white dwarf and a more complex hierarchy remain possible for the carbon star.
+* [Timing and velocities](reports/secondary-tests.md). TIC 45523745 has the most consistent timing confirmation. The tentative systemic velocity of TIC 89062610 loses to a stationary template on withheld visits.
+* [Updated sky counts](survey/follow-up.md). Of 96 candidate pairs, 81 have a previous entry in at least one of two pair catalogues. Of 35 passing stricter cuts, 31 have such an entry.
+* [Three quick offline replays](reports/verification.md) accompany the full research scripts.
 
 ## What held up
 
@@ -18,13 +25,13 @@ No calibrated probability of binding or of a particular companion type has been 
 
 ## Citation and licenses
 
-Willy Nilsson (2026), *Stellar systems lab*, [version 1.0.0](https://github.com/WillyNilsson/stellar-systems-lab/releases/tag/v1.0.0). Cite the particular version or commit you used and the underlying [surveys and prior catalogues](SOURCES.md). Public release documents these analyses and their limitations. It does not establish priority for previously catalogued stars or systems.
+Willy Nilsson (2026), *Stellar systems lab*, [releases](https://github.com/WillyNilsson/stellar-systems-lab/releases). Cite the particular version or commit you used and the underlying [surveys and prior catalogues](SOURCES.md). Public release documents these analyses and their limitations. It does not establish priority for previously catalogued stars or systems.
 
 Original software and its operating instructions are under the [MIT license](LICENSE). Original scientific reports, result tables and figures are by Willy Nilsson under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party data, excerpts and credits retain their own terms throughout the repository. No rights in the underlying observations are granted by the project.
 
 ## What the archive search added
 
-The [all-sky search](survey/README.md) traced 2,392,500 distinct Gaia eclipse candidates and found 96 pairs passing the tighter criteria with distinct periods. Fifty-nine match a previous wide-pair catalogue by position. The other 37 need individual historical checks. The [older SuperWASP light curves](reports/superwasp.md) support both short periods of ES 1056. Their precision was inadequate to verify a fifth star.
+The [all-sky search](survey/README.md) traced 2,392,500 distinct Gaia eclipse candidates and found 96 pairs passing the tighter criteria with distinct periods. Fifty-nine match the 5 kpc catalogue by position and 22 further pairs match Gaia resolved-pair solutions by ID. The [older SuperWASP light curves](reports/superwasp.md) support both short periods of ES 1056. Their precision was inadequate to verify a fifth star.
 
 The [carbon dwarf](reports/carbon-pair.md) is the only exact source-ID overlap between 925 candidate four-star systems and a separate table of 43,574 carbon candidates. The [companion light test](reports/carbon-mass.md) is consistent with a white dwarf. We recovered [two separate Roman infrared spectra](reports/roman.md). A commissioning exposure and approximate wavelength scale limit their interpretation.
 

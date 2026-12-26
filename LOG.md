@@ -81,3 +81,7 @@ We recovered [separate traces](reports/roman.md) in the 149 s WFI14 prism exposu
 ## 26 December 2026 · model comparison and injection tests
 
 [Four long-period signals and two controls](reports/challenges.md). The carbon neighbour fails the shortened-series test and passes the full one. Companion-light counterexamples, wide-orbit velocity limits and an independent Roman edge transfer constrain the interpretation.
+
+## 26 December 2026 · cross-checks, failures and earlier catalogues
+
+The [timing and velocity tests](reports/secondary-tests.md) favour a light-time effect for TIC 45523745. ES 1056 is more sensitive to scan geometry and aperture. The proposed velocity for TIC 89062610 fails to beat a stationary template on withheld groups. A fresh red-star fit is sensitive to 2015. The [survey follow-up](survey/follow-up.md) identifies 81 of 96 pairs in two earlier catalogues and reports six detailed history checks. All three top-level offline replays ran locally. They test selected numerical statements.
