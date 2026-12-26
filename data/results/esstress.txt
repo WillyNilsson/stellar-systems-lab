@@ -1,0 +1,12 @@
+         sample  n  groups  nbase  gamma  scale  absolute_partial_r  sign_flips_10000  phase_matches_1000  cv_null  cv_photocentre  cv_free
+            all 31      22      2 -9.514  0.668               0.762                 0                   8    3.799           2.631    2.454
+           test 19      13      2 -8.509  0.936               0.802                27                   4    4.221           2.254    2.507
+     new_groups 16      11      2 -8.837  0.835               0.701                45                   8    3.332           2.336    2.718
+      unblended 19      13      2 -9.842  0.610               0.777                 8                  10    3.813           2.636    2.401
+ unblended_test  9       6      2 -8.871  0.864               0.777              1265                   2    5.853           2.491    5.127
+         annual 31      22      4 -9.508  0.639               0.766                 0                  43    3.807           2.680    2.351
+          drift 31      22      3 -9.490  0.681               0.767                 0                  31    3.940           2.678    2.507
+              A 21      17      4 -9.813  0.817               0.734               238                  19    4.618           2.913    3.314
+     scan_angle 27      20      4 -9.378  0.458               0.629                 5                   4    2.736           2.974    2.206
+test_scan_angle 18      12      4 -8.845  0.687               0.542               786                   3    3.294           2.886    3.104
+P inner, minimum binary mass, outer photocentre mass function, dark tertiary mass at minimum binary mass 6.63472471602194 2.911014129250949 0.01707681326343156 0.594219535992878

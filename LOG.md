@@ -53,3 +53,7 @@ The [all-sky search](survey/README.md) accounts for 2,392,500 distinct eclipse-c
 ## 2026-12-26 UTC · A prior quadruple entry and a rare catalogue overlap
 
 The [carbon pair](reports/carbon-pair.md) is already row 591 in [Islam's 925-pair catalogue](https://doi.org/10.5281/zenodo.25563402). This corrects the earlier inconclusive priority search. Both periods agree because the Gaia fits are shared. [Checking all 43,574 carbon candidates](data/results/carboncross.txt) gave exactly one ID in common, the confirmed carbon star in this pair. That fact is specific to these catalogues. The possible white dwarf and any past mass transfer remain inferences.
+
+## 2026-12-26 UTC · A relative sky-position check and a weaker velocity test
+
+Using [81 nearly simultaneous measurements](reports/orbit-checks.md), subtracting ES 1056 A from B retained a 1,122-day solution. It predicts withheld relative positions to 0.100 mas against 0.457 with drift and angle controls. The 6.635-day motion alone is far too small. Allowing for scan direction weakens the long-period velocity prediction and reverses the RMS improvement in the full angle-matched set. We retain the fifth body as a candidate. The same drift checks find strong curvature in both carbon components, with a less stable period in B.

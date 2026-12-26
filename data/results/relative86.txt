@@ -1,0 +1,23 @@
+pairs, largest dt in s, largest angle difference in rad 81 2.585396356880665 1.3375807876303547e-05
+transits with multipeak or blended flags, B 0
+A local P, e and phase [1.2224651e+03 8.9990000e-01 1.8627000e+00]
+B local P, e and phase [1.1176924e+03 3.7500000e-01 3.3484000e+00]
+B-A local P, e and phase [1.1216893e+03 3.5640000e-01 3.3906000e+00]
+source  n  groups model  rms_mas  cv_rms_mas  long_axis_mas
+     A 81      36  scan   0.0402      0.0440            NaN
+     A 81      36 short   0.0375      0.0439            NaN
+     A 81      36  long   0.0394      0.0450         0.0198
+     A 81      36  both   0.0373      0.0489         0.0110
+     B 81      36  scan   0.3384      0.4590            NaN
+     B 81      36 short   0.2835      0.4999            NaN
+     B 81      36  long   0.0663      0.0908         0.7755
+     B 81      36  both   0.0608      0.1007         0.7447
+   B-A 81      36  scan   0.3396      0.4566            NaN
+   B-A 81      36 short   0.2866      0.5010            NaN
+   B-A 81      36  long   0.0797      0.1004         0.7665
+   B-A 81      36  both   0.0762      0.1120         0.7416
+Pinner [days], outer photocentre [AU] 6.63472471602194 0.5438753092058223
+Mtot [sun], relative inner a [AU], ratio outer / inner 2.91 0.09865507974962712 5.512897162377267
+Mtot [sun], relative inner a [AU], ratio outer / inner 4.0 0.10969204153405114 4.958202086493119
+Mtot [sun], relative inner a [AU], ratio outer / inner 10.0 0.1488750049701443 3.6532345326530273
+Mass required if inner relative a equals long axis [sun] 487.5651577875647
