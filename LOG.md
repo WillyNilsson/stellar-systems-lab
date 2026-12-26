@@ -77,3 +77,7 @@ We recovered [separate traces](reports/roman.md) in the 149 s WFI14 prism exposu
 ## 26 December 2026 · public baseline and follow-up plan
 
 [GitHub v1.0.0](https://github.com/WillyNilsson/stellar-systems-lab/releases/tag/v1.0.0) is commit 26e8be6f82afce7ecb59aae54cc3b8ac3d79dd3b. The published [Zenodo copy](https://doi.org/10.5281/zenodo.25644941) matched the service's reported length and checksum. All 693 files inside matched a local git archive of the commit by SHA-256 after removing the enclosing folder. The [follow-up tests](reports/test-plan.md) start from this baseline.
+
+## 26 December 2026 · model comparison and injection tests
+
+[Four long-period signals and two controls](reports/challenges.md). The carbon neighbour fails the shortened-series test and passes the full one. Companion-light counterexamples, wide-orbit velocity limits and an independent Roman edge transfer constrain the interpretation.

@@ -20,3 +20,4 @@ analysis/eso/*.fits.Z
 
 analysis/roman/*.asdf
 analysis/roman/rebuilt/
+analysis/challenges/*.npy
