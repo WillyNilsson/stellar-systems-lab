@@ -4,6 +4,10 @@
 
 **[Zenodo v1.1.0](https://doi.org/10.5281/zenodo.25645229)** · [Baseline v1.0.0](https://doi.org/10.5281/zenodo.25644941) · [All archived versions](https://doi.org/10.5281/zenodo.25644940) · [Test plan](reports/test-plan.md)
 
+## [Three draft papers](papers/)
+
+Read the [carbon dwarf](papers/01-carbon/Carbon-dwarf.pdf), [eclipse timing](papers/02-clocks/Eclipse-timing.pdf) and [Gaia search](papers/03-survey/Gaia-search.pdf) manuscripts. These author drafts have not been submitted to a journal.
+
 ## Follow-up results
 
 * [Orbit and light tests](reports/challenges.md). The carbon neighbour clears the full drift test and fails the early one. A white dwarf and a more complex hierarchy remain possible for the carbon star.
