@@ -36,3 +36,5 @@ Record the result, its limits and its provenance together. Keep unsuccessful tes
 
 * [ES 1056 and its velocity tests](reports/ES-1056.md)
 * [TIC 45523745 and the independent eclipse timing test](reports/eclipse-timing.md)
+
+* [Two independent eclipse periods and earlier observations](reports/resolved-pairs.md)

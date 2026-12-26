@@ -1,0 +1,108 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T00:25:10 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T00:25:10	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F608%2FA95&-c=54.576899184534064+-27.37598107313142&-c.rs=20&-out.max=1000&-out.all	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=054.576899-27.375981,rs=20.	
+#Constraint -out.all
+
+#RESOURCE=yCat_36080095
+#Name: J/A+A/608/A95
+#Title: GES: multi-line spectroscopic binary candidates (Merle+, 2017)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/608/a95	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/608/a95	    IVOID of underlying data collection
+#INFO	creator=Merle T.	    First author or institution
+#INFO	cites=bibcode:2017A&A...608A..95M	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/608/A95	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36080095	    Dataset identifier that can be used for citation
+#INFO	publication_date=2019-08-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_608_A95_tablea1:
+#Name: J/A+A/608/A95/tablea1
+#Title: List of SB2 candidates in the field ordered by right ascension
+#Column	_r	(F5.2)	Distance from center (054.57690-27.37598)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	CName	(A16)	GES name (HHMMSSss+DDMMSSs, J2000)	[ucd=meta.id;meta.main]
+#Column	Flag	(A5)	Final flag after visual inspection (G1)	[ucd=meta.code.error]
+#Column	Nexp	(I1)	Number of exposures available for that star	[ucd=meta.number]
+#Column	NSp	(I2)	Number of available spectra (G2)	[ucd=meta.number]
+#Column	Setup	(a9)	Spectrograph setup(s)	[ucd=instr.setup]
+#Column	MJD	(F9.3)	Modified Julian date of the unique observation listed	[ucd=time.epoch]
+#Column	RV1	(F7.2)	Radial velocity of first component	[ucd=spect.dopplerVeloc]
+#Column	RV2	(F7.2)	Radial velocity of second component	[ucd=spect.dopplerVeloc]
+#Column	Vmag	(F5.2)	Visual magnitude of the source	[ucd=phot.mag;em.opt.V]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right ascension (derived from CName) for Eq=J2000	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (derived from CName) for Eq=J2000	[ucd=pos.eq.dec;meta.main]
+_r	recno	CName	Flag	Nexp	NSp	Setup	MJD	RV1	RV2	Vmag	Simbad	_RA	_DE
+arcsec	 	 	 	 	 	 	d	km/s	km/s	mag	 	deg	deg
+-----	--------	----------------	-----	-	--	---------	---------	-------	-------	-----	------	---------	---------
+ 0.24	      38	03381845-2722333	2020A	4	 4	HR10 HR21	56208.238	 -46.86	  98.89	12.90	Simbad	054.57687	-27.37592
+
+#Table	J_A_A_608_A95_tablea2:
+#Name: J/A+A/608/A95/tablea2
+#Title: List of SB3 candidates in the field ordered by right ascension
+#Column	_r	(F5.2)	Distance from center (054.57690-27.37598)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	CName	(A16)	GES name (HHMMSSss+DDMMSSs, J2000)	[ucd=meta.id;meta.main]
+#Column	Flag	(A5)	Final flag after visual inspection (G1)	[ucd=meta.code.error]
+#Column	Nexp	(I1)	Number of exposures available for that star	[ucd=meta.number]
+#Column	NSp	(I2)	Number of available spectra (G2)	[ucd=meta.number]
+#Column	Setup	(a9)	Spectrograph setup(s)	[ucd=instr.setup]
+#Column	MJD	(F9.3)	Modified Julian date of the unique observation listed	[ucd=time.epoch]
+#Column	RV1	(F7.2)	Radial velocity of first component	[ucd=spect.dopplerVeloc]
+#Column	RV2	(F6.2)	Radial velocity of second component	[ucd=spect.dopplerVeloc]
+#Column	RV3	(F6.2)	Radial velocity of third component	[ucd=spect.dopplerVeloc]
+#Column	Vmag	(F5.2)	Visual magnitude of the source	[ucd=phot.mag;em.opt.V]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right ascension (derived from CName) for Eq=J2000	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (derived from CName) for Eq=J2000	[ucd=pos.eq.dec;meta.main]
+#Table	J_A_A_608_A95_tableb1:
+#Name: J/A+A/608/A95/tableb1
+#Title: List of SB2 candidates in selected fields ordered by right ascension
+#Column	_r	(F5.2)	Distance from center (054.57690-27.37598)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Field	(a12)	Field name (1)	[ucd=obs.field]
+#Column	CName	(A16)	GES name (HHMMSSss+DDMMSSs, J2000)	[ucd=meta.id;meta.main]
+#Column	Flag	(A5)	Final flag after visual inspection (G1)	[ucd=meta.code.error]
+#Column	Nexp	(I2)	Number of exposures available for that star	[ucd=meta.number]
+#Column	NSp	(I2)	Number of available spectra (G2)	[ucd=meta.number]
+#Column	Setup	(a15)	Spectrograph setup(s)	[ucd=instr.setup]
+#Column	MJD	(F9.3)	Modified Julian date of the unique observation listed	[ucd=time.epoch]
+#Column	RV1	(F7.2)	Radial velocity of first component	[ucd=spect.dopplerVeloc]
+#Column	RV2	(F6.2)	Radial velocity of second component	[ucd=spect.dopplerVeloc]
+#Column	Vmag	(F5.2)	Visual magnitude of the source	[ucd=phot.mag;em.opt.V]
+#Column	n_Vmag	(A1)	[b] Note on Vmag (2)	[ucd=meta.note]
+#Column	_RA	(F9.5)	Right ascension (derived from CName) for Eq=J2000	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (derived from CName) for Eq=J2000	[ucd=pos.eq.dec;meta.main]
+#Table	J_A_A_608_A95_tablec1:
+#Name: J/A+A/608/A95/tablec1
+#Title: SB2, SB3, and SB4 candidates in clusters ordered by increasing identifier
+#Column	_r	(F5.2)	Distance from center (054.57690-27.37598)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Cluster	(a12)	Cluster name	[ucd=meta.id.parent]
+#Column	CName	(A16)	GES name (HHMMSSss+DDMMSSs, J2000)	[ucd=meta.id;meta.main]
+#Column	Flag	(A5)	Final flag after visual inspection (G1)	[ucd=meta.code.error]
+#Column	Nexp	(I2)	Number of exposures available for that star	[ucd=meta.number]
+#Column	NSp	(I3)	Number of available spectra (G2)	[ucd=meta.number]
+#Column	Setup	(a34)	Spectrograph setup(s)	[ucd=instr.setup]
+#Column	MJD	(F9.3)	Modified Julian date of the unique observation listed	[ucd=time.epoch]
+#Column	RV1	(F7.2)	Radial velocity of first component	[ucd=spect.dopplerVeloc]
+#Column	RV2	(F6.2)	Radial velocity of second component	[ucd=spect.dopplerVeloc]
+#Column	RV3	(F6.2)	? Radial velocity of third component	[ucd=spect.dopplerVeloc]
+#Column	SB	(A4)	SB type	[ucd=src.class]
+#Column	Memb	(A1)	[yn] whether the SB candidate belongs to the cluster or not (see Sect. 4.2) ?	[ucd=meta.note]
+#Column	u_Memb	(A1)	[?] Uncertainy flag on Memb	[ucd=meta.code.error]
+#Column	Rem	(a25)	Additional information after detailed inspection of their spectra and CCFs(1)	[ucd=meta.note]
+#Column	_RA	(F9.5)	Right ascension (derived from CName) for Eq=J2000	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (derived from CName) for Eq=J2000	[ucd=pos.eq.dec;meta.main]

@@ -12,3 +12,9 @@ The named projects produced the observations. They have not endorsed the interpr
 ## Carbon and DESI sources
 
 The [FAST score definitions and source rows](https://content.cld.iop.org/journals/0004-637X/982/2/184/revision1/apjadba53t2_mrt.txt) are from Roulston et al. (2025). [DESI DR1](https://data.desi.lbl.gov/doc/releases/dr1/) and the [Milky Way Survey stellar-parameter catalogue](https://data.desi.lbl.gov/doc/releases/dr1/vac/mws/) provide spectroscopy of the neighbouring K star. See [DESI acknowledgments](https://www.desi.lbl.gov/acknowledgments/) for attribution and collaboration credits. Credit ESA/Gaia/DPAC and [GaiaXPy](https://gaiaxpy.readthedocs.io/) for the XP spectra and calibration.
+
+## Eclipse checks and earlier work
+
+[ZTF catalogue](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/249/18), [ATLAS](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/156/241), [Gaia-ESO](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/608/A95), [SPYGLASS](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJ/917/23), [VSX](https://www.aavso.org/vsx/), the [Washington Double Star Catalog](https://www.astro.gsu.edu/wds/) and [Multiple Star Catalog snapshot](https://www.ctio.noirlab.edu/~atokovin/stars/newmsc-20260619.tar.gz) provide earlier identifications.
+
+The text searches span [Fezenko et al.](https://arxiv.org/abs/2202.00021), the TESS studies at [2202.05790](https://arxiv.org/abs/2202.05790), [2309.14200](https://arxiv.org/abs/2309.14200), [2510.27470](https://arxiv.org/abs/2510.27470), [2608.22935](https://arxiv.org/abs/2608.22935), [Zasche et al.](https://arxiv.org/abs/2205.03934) and the [SkyDex comparison](https://github.com/macrogrants/skydex/tree/main/findings/code/gaia-dr4-blended-2plus2-check). The [archived SIMBAD results](analysis/prior/combined.csv) came from the Harvard mirror via queued TAP. They also include nearby objects. Match by coordinates before attributing a paper to a source.
