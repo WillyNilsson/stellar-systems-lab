@@ -1,6 +1,6 @@
 # A carbon dwarf in a possible four-star system
 
-**Best carbon lead** · Gaia 1406625501955834368 and 1406625536315572608, also TIC 219503670 and 219503667. A published optical classification, a spectrum of its neighbour, and two Gaia orbit solutions make this a particularly useful target for independent checks. The wide pair and both orbital fits were already catalogued. We have not established whether the full interpretation has appeared elsewhere.
+**Best carbon lead** · Gaia 1406625501955834368 and 1406625536315572608, also TIC 219503670 and 219503667. A published optical classification, a spectrum of its neighbour, and two Gaia orbit solutions make this a particularly useful target for independent checks. The pair was already reported as a **candidate 2+2**. The particular point of interest here is the carbon classification of component A.
 
 ![Two astrometric fits and two observed spectra](../figures/carbon-pair.png)
 
@@ -37,9 +37,19 @@ The [three individual DESI velocities](../analysis/ex/rvep_C1B.csv) for B are +8
 
 The [NSS masses](../analysis/q/carbon_sm.csv) give a model-based mass near 0.55 solar masses for A's inner companion under negligible companion light. A white dwarf that transferred carbon is plausible. Neither its type nor B's inner companion has been directly identified.
 
-## What would be new?
+## Is this already known?
 
-A search of the [June 2026 Multiple Star Catalog](https://www.ctio.noirlab.edu/~atokovin/stars/newmsc-20260619.tar.gz) found no entry within 23 arcminutes. Neither ID occurs in the 3,101-row [Ba/CH analysis data](https://arxiv.org/abs/2612.11312) checked here. That sample has its own selection rules. Exact-ID searches across the other named lists also found no combined report. Direct SIMBAD attempts for this pair returned server errors and carry no negative weight. A defensible description is **a published carbon dwarf in a known wide pair with two Gaia orbital solutions, consistent with a 2+2 hierarchy**.
+**Yes, as a candidate quadruple.** Both identifiers occur together in **sequence 591** of [Islam (2026), version 2](https://arxiv.org/abs/2612.21015), revised December 24. The [Zenodo data release](https://doi.org/10.5281/zenodo.25563402) contains the [matching row](../analysis/prior/islam591.csv) in `catalogue/catalogue.csv`. The two periods, 1,272.81 and 1,703.22 days, come from the same Gaia solutions we used. The article is a preprint. This match settles priority for listing the candidate without independently confirming either orbit.
+
+**The carbon connection is unusual in these two tables.** Comparing all 925 pairs (1,850 component entries with 1,849 distinct identifiers) to all 43,574 entries of Roulston et al. table 2 produced exactly **one** common identifier. It is the FAST score-5 component A. Searching by sky position independently gave the same single coincidence within 2 or 5 arcseconds, at 0.18 arcsec. A second hit within 15 arcseconds is B next to the same entry for A. See the [complete comparison summary](../data/results/carboncross.txt). The catalogues have different magnitude, sky, orbital and classification selection effects. This calculation cannot measure incidence or establish the first known case in the literature.
+
+A June 2026 [Multiple Star Catalog](https://www.ctio.noirlab.edu/~atokovin/stars/newmsc-20260619.tar.gz) search had no entry within 23 arcminutes. Neither ID occurs in the 3,101-row [Ba/CH analysis data](https://arxiv.org/abs/2612.11312) checked here. An initial SIMBAD attempt failed. The later [Harvard mirror query](../analysis/prior/combined.csv) returned other fields successfully but no object within 18 arcseconds of B. Reliance on those checks alone would have missed row 591.
+
+The useful follow-up would be to establish whether A's close companion is a white dwarf and to compare A's composition with its neighbour. If they formed together, B can provide a reference for the composition before any carbon was transferred. A spectral classification does not establish a transfer history.
+
+### Reproduce the catalogue comparison
+
+From the analysis directory download the [version 2 ZIP](https://zenodo.org/api/records/25563402/files/zenodo_v2.zip/content) and the [Roulston table](https://content.cld.iop.org/journals/0004-637X/982/2/184/revision1/apjadba53t2_mrt.txt). Run `python3 carboncross.py zenodo_v2.zip apjadba53t2_mrt.txt`. The script reads only the CSV from the ZIP and preserves the 64-bit identifiers as text. It prints checksums of the two tables. Coordinate matching uses the published coordinates as supplied, without correction for the epoch difference.
 
 ## Selection
 

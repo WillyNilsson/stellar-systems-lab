@@ -22,3 +22,7 @@ The text searches span [Fezenko et al.](https://arxiv.org/abs/2202.00021), the T
 ## ESO and Gaia-ESO spectra
 
 Based on observations collected at the European Southern Observatory under ESO programme 188.B-3002(J), retrieved from the [ESO Science Archive Facility](https://archive.eso.org/). Credit also goes to the Gaia-ESO Survey and its reductions, described in the [ESO data release](https://www.eso.org/rm/api/v1/public/releaseDescriptions/152). Use the [raw observation manifest](data/giraffe-raw.csv), [alternate reductions](analysis/eso/spectra.csv), [Merle et al. candidate table](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/608/A95) and [Gaia-ESO velocity catalogue](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/676/A129) for the spectroscopy of TIC 89062612 and its comparisons.
+
+## Astrometric quadruple catalogue
+
+The [row 591 excerpt](analysis/prior/islam591.csv) is from Md Rashadul Islam (2026), [Wide pairs of astrometric binaries in Gaia DR4, version 2](https://doi.org/10.5281/zenodo.25563402), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [preprint](https://arxiv.org/abs/2612.21015) describes the cuts. The extracted row retains the published values. The cross-match to Roulston et al. is our calculation.

@@ -49,3 +49,7 @@ The [all-sky search](survey/README.md) accounts for 2,392,500 distinct eclipse-c
 ## 2026-12-26 UTC · Individual exposures explain a velocity discrepancy
 
 [Four original VLT frames](reports/VLT-105.md) show opposing velocity changes in TIC 89062612. A fit tied to its period predicts line separations with 14 km/s RMS, compared with 50 for a constant and 98 for the neighbouring star's period. The first separation matches the published single-observation value much better than a combined spectrum does. The individual component velocities differ from the paper and the HR21 combined-spectrum preference is weak. Only one night is available. The neighbouring star's apparent velocity curve in Gaia spectra is ambiguous. For STI 2097 the [direct velocity test](analysis/pairrv.csv) supports orbital motion more clearly for B than for A.
+
+## 2026-12-26 UTC · A prior quadruple entry and a rare catalogue overlap
+
+The [carbon pair](reports/carbon-pair.md) is already row 591 in [Islam's 925-pair catalogue](https://doi.org/10.5281/zenodo.25563402). This corrects the earlier inconclusive priority search. Both periods agree because the Gaia fits are shared. [Checking all 43,574 carbon candidates](data/results/carboncross.txt) gave exactly one ID in common, the confirmed carbon star in this pair. That fact is specific to these catalogues. The possible white dwarf and any past mass transfer remain inferences.
