@@ -1,0 +1,8 @@
+{
+  "title": "Stellar systems lab: archival tests of candidate hierarchical stars",
+  "description": "Reproducible analysis software, research notes, input extracts and comparison tests for stellar multiplicity. Includes an all-sky Gaia eclipse-pair screen, a FAST carbon dwarf match in Islam (2026) row 591, Roman commissioning cutouts, ES 1056, TIC 89062612 and TIC 45523745. These are exploratory AI-assisted analyses. The proposed physical associations and companion types remain hypotheses. Original code is MIT, original research text, figures and result tables are CC BY 4.0. Third-party survey data retain their source terms. See SOURCES.md and README.md for credits and scope.",
+  "creators": [{"name": "Nilsson, Willy"}],
+  "license": "mit",
+  "upload_type": "software",
+  "keywords": ["Gaia", "eclipsing binaries", "carbon dwarfs", "astrometry", "hierarchical stellar systems"]
+}

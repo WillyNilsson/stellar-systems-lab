@@ -6,13 +6,19 @@
 
 | Question | Working assessment | Strongest evidence and main limitation |
 |---|---|---|
-| [Are TIC 89062612 and 89062610 one system?](reports/VLT-105.md) | **85–95%** for a bound pair of binaries | [Two separate eclipse patterns](reports/resolved-pairs.md) and matching sky motion. Four VLT exposures show the first binary's lines moving as predicted. A precise relative velocity is missing. |
-| [Does ES 1056 contain five stars?](reports/ES-1056.md) | **65–80%** for a bound triple plus a binary | The 6.63-day pair shows a much larger 1,121-day motion. The relative position test is strong. The [velocity test depends on scan direction](reports/orbit-checks.md). |
-| [Is the carbon dwarf in a four-star system?](reports/carbon-pair.md) | **50–70%** for two bound binaries | Both stars show astrometric motion. The neighbour's period is less secure. This pair already appears as candidate 591 in [Islam's catalogue](https://doi.org/10.5281/zenodo.25563402). |
-| [Is TIC 45523745 a triple?](reports/eclipse-timing.md) | **Above 95%** for the triple alone | The Gaia orbit predicts eclipse timing in TESS. Gaia had already identified multiple components. The wide neighbour has a conflicting reported velocity. |
+| [Are TIC 89062612 and 89062610 one system?](reports/VLT-105.md) | Two distinct eclipsing sources. Binding plausible. | [Two separate eclipse patterns](reports/resolved-pairs.md) and matching sky motion. Four VLT exposures show the first binary's lines moving as predicted. A precise relative velocity is missing. |
+| [Does ES 1056 contain five stars?](reports/ES-1056.md) | Possible triple plus binary. | The 6.63-day pair shows a much larger 1,121-day motion. The relative position test is strong. The [velocity test depends on scan direction](reports/orbit-checks.md). |
+| [Is the carbon dwarf in a four-star system?](reports/carbon-pair.md) | Astrometric 2+2 candidate. | Both stars show astrometric motion. The neighbour's period is less secure. This pair already appears as candidate 591 in [Islam's catalogue](https://doi.org/10.5281/zenodo.25563402). |
+| [Is TIC 45523745 a triple?](reports/eclipse-timing.md) | Strong timing support for a triple. | The Gaia orbit predicts eclipse timing in TESS. Gaia had already identified multiple components. The wide neighbour has a conflicting reported velocity. |
 | [What is the original red star?](reports/Findings.md) | Orbital motion likely. Specific chemistry unresolved. | The mass depends strongly on the orbit and light model. [32 Gaia spectra](reports/original-RVS.md) yielded no trustworthy velocity. The dwarf S hypothesis has no secure spectral confirmation. |
 
-These ranges are subjective judgments about the specified physical interpretations. No statistical posterior was computed. They are separate from discovery priority, individual catalogue scores and the number of matches under a randomized control. Catalogue fits and refits of the same observations share evidence.
+No calibrated probability of binding or of a particular companion type has been established. Working confidence ranges in earlier commits were subjective and are superseded. Refits of the same observations share evidence.
+
+## Citation and licenses
+
+Willy Nilsson (2026), *Stellar systems lab*, [version 1.0.0](https://github.com/WillyNilsson/stellar-systems-lab/releases/tag/v1.0.0). Cite the particular version or commit you used and the underlying [surveys and prior catalogues](SOURCES.md). Public release documents these analyses and their limitations. It does not establish priority for previously catalogued stars or systems.
+
+Original software and its operating instructions are under the [MIT license](LICENSE). Original scientific reports, result tables and figures are by Willy Nilsson under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party data, excerpts and credits retain their own terms throughout the repository. No rights in the underlying observations are granted by the project.
 
 ## What the archive search added
 

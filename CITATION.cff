@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the release used, and separately credit the original surveys and catalogues listed in SOURCES.md."
+title: "Stellar systems lab: archival tests of candidate hierarchical stars"
+authors:
+  - family-names: Nilsson
+    given-names: Willy
+repository-code: "https://github.com/WillyNilsson/stellar-systems-lab"
+type: software
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+keywords:
+  - astrometry
+  - eclipsing binaries
+  - carbon dwarfs
+  - Gaia
