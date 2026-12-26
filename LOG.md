@@ -85,3 +85,7 @@ We recovered [separate traces](reports/roman.md) in the 149 s WFI14 prism exposu
 ## 26 December 2026 · cross-checks, failures and earlier catalogues
 
 The [timing and velocity tests](reports/secondary-tests.md) favour a light-time effect for TIC 45523745. ES 1056 is more sensitive to scan geometry and aperture. The proposed velocity for TIC 89062610 fails to beat a stationary template on withheld groups. A fresh red-star fit is sensitive to 2015. The [survey follow-up](survey/follow-up.md) identifies 81 of 96 pairs in two earlier catalogues and reports six detailed history checks. All three top-level offline replays ran locally. They test selected numerical statements.
+
+## 26 December 2026 · tested release
+
+The [v1.1.0 release](https://github.com/WillyNilsson/stellar-systems-lab/releases/tag/v1.1.0) points to 1dba7b00b5469c816f1ecdde295527c99fa77b57. The [Zenodo copy](https://doi.org/10.5281/zenodo.25645229) passed its size and checksum tests and all 753 member files matched a clean git archive by SHA-256. The three top-level scripts ran from the clean export using Python with isolated mode, site packages disabled and bytecode generation off.
