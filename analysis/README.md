@@ -24,3 +24,7 @@ python3 evaltiming.py
 * `fullmodels.csv` contains selected Gaia DR4 variability rows. `q.csv` contains selected NSS two-body orbit fields. `../data/provenance.csv` records public request URLs and checksums for directly retrieved inputs with local request records.
 
 Quoted RMS values are descriptive. A held-out season is one group of adjacent sectors. Both primary and secondary minima use the same light curve and cannot be counted as independent experiments.
+
+## ES 1056 spectroscopy
+
+Run `python3 doubletest.py` followed by `python3 outertest.py` and `python3 esfig.py`. The figure is written to analysis/figures. The small observational data are included. See the velocity report for the distinction between the 12 training spectra and 19 test spectra.

@@ -29,3 +29,5 @@ Record the result, its limits and its provenance together. Keep unsuccessful tes
 * [Original red star and mass discrepancy](reports/Findings.md)
 * [New narrow-band spectroscopy check](reports/original-RVS.md)
 * [Reproduction guide](analysis/README.md) and [input manifest](data/provenance.csv)
+
+* [ES 1056 and its velocity tests](reports/ES-1056.md)

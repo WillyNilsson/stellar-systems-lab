@@ -25,3 +25,7 @@ There are 32 Gaia RVS epoch spectra, each extremely noisy. A calcium-triplet sca
 ### Search in progress
 
 The input Gaia DR4 eclipsing-binary table has 2,392,500 distinct source IDs. Coverage, selection, prior-art checks, follow-up, and rejected alternatives are being recorded as the analysis proceeds. This is a targeted validation exercise, with no estimate of the Galactic frequency of these systems.
+
+## 2026-12-26 UTC · Spectral check on the possible five-star system
+
+The 6.635-day orbit predicts the other 19 spectra of ES 1056 B. When we use the common shift of the two sets of lines to test the long orbit, the 19-visit set favors 0.94 of the predicted scale, while the full set favors 0.67. Gaia's attempted combined fit failed. See the [complete test and limitations](reports/ES-1056.md). The visual pair and several component measurements already existed.
