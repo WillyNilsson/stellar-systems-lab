@@ -1,0 +1,5 @@
+key,local_path,bytes,sha256,public_url
+a10,eso/a10.fits.Z,5542416,c6a17101e5d3912761959bc22ccfe6c2668ea95e9ff300e891e9c46dd844eedb,https://dataportal.eso.org/dataPortal/file/GIRAF.2012-10-08T05:43:20.876
+b10,eso/b10.fits.Z,5578405,ceeff9209f5c4d59ff5ba4ad1f1e6c3097ef4c32fd7e0df06c8bac5bab48750c,https://dataportal.eso.org/dataPortal/file/GIRAF.2012-10-08T06:14:11.914
+a21,eso/a21.fits.Z,7233685,8f089ed7bf2c2a912aee03fd00068524bb04c230e63de4bcc412872a25617254,https://dataportal.eso.org/dataPortal/file/GIRAF.2012-10-08T07:53:57.130
+b21,eso/b21.fits.Z,7252392,a0b99dba2ac3faa641492d06df9306d83d07ba62888f25187f9b92e9beed2497,https://dataportal.eso.org/dataPortal/file/GIRAF.2012-10-08T08:19:50.286

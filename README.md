@@ -40,3 +40,5 @@ Record the result, its limits and its provenance together. Keep unsuccessful tes
 * [Two independent eclipse periods and earlier observations](reports/resolved-pairs.md)
 
 * [All-sky search, 96 pairs and 32 comparison skies](survey/README.md)
+
+* [Four original VLT spectra of TIC 89062612](reports/VLT-105.md)

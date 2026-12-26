@@ -45,3 +45,7 @@ The [ground and TESS checks](reports/resolved-pairs.md) identify two independent
 ## 2026-12-26 UTC · All-sky search completed
 
 The [all-sky search](survey/README.md) accounts for 2,392,500 distinct eclipse-candidate IDs. The main-data cut retains 939,931. We found 96 tight pairs with distinct periods and eight corresponding matches across 32 displaced, ordered comparison catalogues. All 4,480 unmatched IDs were recovered in a separate table flagged outside the main catalogue. Adding them yielded no extra tight pairs. Fifty-nine of the 96 match the 5 kpc catalogue by position. SkyDex already discusses the attractive 3.536 / 2.197 day candidate found near the end. An offline rerun reproduced all observed and displaced-pair tables.
+
+## 2026-12-26 UTC · Individual exposures explain a velocity discrepancy
+
+[Four original VLT frames](reports/VLT-105.md) show opposing velocity changes in TIC 89062612. A fit tied to its period predicts line separations with 14 km/s RMS, compared with 50 for a constant and 98 for the neighbouring star's period. The first separation matches the published single-observation value much better than a combined spectrum does. The individual component velocities differ from the paper and the HR21 combined-spectrum preference is weak. Only one night is available. The neighbouring star's apparent velocity curve in Gaia spectra is ambiguous. For STI 2097 the [direct velocity test](analysis/pairrv.csv) supports orbital motion more clearly for B than for A.

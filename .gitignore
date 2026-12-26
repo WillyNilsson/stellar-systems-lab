@@ -14,3 +14,6 @@ analysis/figures/
 survey/cache/
 survey/rerun/
 survey/figures/
+
+analysis/eso/rebuilt/
+analysis/eso/*.fits.Z
