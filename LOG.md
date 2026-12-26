@@ -57,3 +57,7 @@ The [carbon pair](reports/carbon-pair.md) is already row 591 in [Islam's 925-pai
 ## 2026-12-26 UTC · A relative sky-position check and a weaker velocity test
 
 Using [81 nearly simultaneous measurements](reports/orbit-checks.md), subtracting ES 1056 A from B retained a 1,122-day solution. It predicts withheld relative positions to 0.100 mas against 0.457 with drift and angle controls. The 6.635-day motion alone is far too small. Allowing for scan direction weakens the long-period velocity prediction and reverses the RMS improvement in the full angle-matched set. We retain the fifth body as a candidate. The same drift checks find strong curvature in both carbon components, with a less stable period in B.
+
+## 2026-12-26 UTC · Last three fields in the extended sample
+
+[Further TESS tests](reports/resolved-pairs.md) localized two signals for the known SkyDex case and show strong alternating eclipse depths for both sources in row 221. The faint first component in row 222 is a less reliable case. Row 220 has only 11 valid velocities on one component. The swapped and correct periods give similar errors. Repeated SIMBAD service failures on these fields do not count as negative results.

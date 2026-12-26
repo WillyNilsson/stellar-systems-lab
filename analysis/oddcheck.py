@@ -45,4 +45,4 @@ def run(seq):
  a=pd.DataFrame(out,columns='i k sector even even_err odd odd_err odd_snr half_rms full_rms ratio'.split())
  a.to_csv('oddcheck.csv',index=False)
  print(a.groupby(['i','k']).odd_snr.agg(['min','median','max']).round(2).to_string())
-if __name__=='__main__':run([94,105,200,203,210,212,216,217])
+if __name__=='__main__':run([94,105,200,203,210,212,216,217,220,221,222])

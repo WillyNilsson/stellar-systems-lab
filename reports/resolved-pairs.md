@@ -39,6 +39,20 @@ A second test splits each predicted flux curve into a part repeating every half 
 
 **Failures retained.** In row 94 the first source fails the blind full-series frequency test. Rows 203 and 217 have weak ground-based evidence for A. Row 216 has two strong ZTF signals but a TESS position mismatch of 0.23–0.25 pixel, comparable to the separation. Row 214 is CzeV 2708, already in [Zasche et al. (2022)](https://arxiv.org/abs/2205.03934). Row 206 matches [Fezenko et al. (2022)](https://arxiv.org/abs/2202.00021). These checks rule out treating the sample as a list of new discoveries.
 
+## Three additional fields from the complete survey
+
+We tested nine further [TESS cutouts](../data/tess-sources.csv). The following are diagnostic checks. They use the periods listed by Gaia DR4. The reported position error is the discrepancy in the vector connecting the two variable images, measured in TESS pixels.
+
+| Row and TIC numbers | Periods in days | Sectors | Vector discrepancy | Assessment |
+|---|---|---|---|---|
+| 220 · 234747500 and 234742498 | 3.53572, 2.19674 | 12, 66, 103 | 0.015–0.054 | Clear signals in blended pixels. Both components had already been studied together by SkyDex. |
+| 221 · 224564161 and 224555455 | 0.87867, 0.78077 | 12, 66, 103 | 0.020–0.054 | Alternating minima are recovered for both periods. Both had earlier Gaia eclipse entries. |
+| 222 · 1213367889 and 343469304 | 0.26746, 0.65944 | 12, 93, 103 | 0.014–0.049 | Clear second period, much weaker first signal, separation only 0.11–0.12 pixel. |
+
+The strongest of the three is ASASSN-V J164351.65−451529.1, row 220. The older DR3 listing gave A about 9.02 days. [SkyDex's component list](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-blended-2plus2-check/stars.csv) gives both exact DR4 identifiers. See also their [conclusions](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-blended-2plus2-check/verdicts.csv). Our TESS template correlations are 0.95–0.97 for A and 0.81–0.88 for B. In 11 valid Gaia velocity visits to B, leave-group-out errors fell from 102 to 90 km/s. Swapping the periods gave 92 km/s. Those errors are too similar and too large for a useful velocity confirmation. The other five stars in these three fields had no valid single-line velocities in the retrieved epoch tables.
+
+Full [pixel fits](../analysis/tresults.csv), [odd-even tests](../analysis/oddcheck.csv) and [velocity results](../data/results/velocity-pairs.txt) include these cases. Some sky input tables for rows 217–222 are two-target extracts used for geometry. They do not measure the completeness of the surrounding field. The queued Harvard SIMBAD bibliography below predates rows 220–222. Follow-up queries to Harvard, Strasbourg and the South African mirror failed or timed out. Treat the bibliography for these three pairs as incomplete.
+
 ## Reproduce
 
 From the analysis directory run `python3 periods.py`, `python3 aliases.py`, `python3 oddcheck.py`, `python3 releasecheck.py` and `python3 groundfig.py`. [The release comparison](../analysis/releases.csv) propagates DR4 positions to 2016, uses one common distance for the proper-motion difference and ignores covariance, perspective and internal photocentre shifts. The two Gaia releases share observations. The estimated lower mass is the escape-speed threshold using projected quantities. It cannot demonstrate binding.

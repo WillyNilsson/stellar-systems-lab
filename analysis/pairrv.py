@@ -46,7 +46,7 @@ def runone(i,k):
  return out
 def main():
  rows=[]
- for i in [105,200]:
+ for i in [105,200,220,221,222]:
   for k in (1,2):rows.extend(runone(i,k))
  a=pd.DataFrame(rows,columns='i k model n groups gamma sin_k cos_k fit_rms cv_rms cv_mad lo_gamma hi_gamma lo_k hi_k flips'.split())
  a.to_csv('pairrv.csv',index=False)
