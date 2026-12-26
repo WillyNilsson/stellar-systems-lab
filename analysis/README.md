@@ -55,3 +55,13 @@ Run `python3 aliases.py` for the [alternative-period tests](aliases.csv). Each s
 The [VLT report](../reports/VLT-105.md) lists the commands and the upstream data. The five template numbers 0 through 4 correspond to Gaia-ESO targets 10193576+1952114, 14002617−1008468, 12120814−4102263, 09115244−6459462 and 14000945−2810587. The adopted catalogue velocities in km/s are 12.38, 20.91, 39.35, 1.66 and −26.05. These are empirical comparisons of similar cool spectra. They are not certified radial-velocity standards. GIRAFFE reductions of the same four exposures are treated as the same observations. File views10.csv contains two separate HR10 traces. File views21.csv is the corresponding HR21 measurement. In the combined-spectrum table the target index −1 denotes the actual target and a positive target denotes a comparison star.
 
 Run `python3 pairrv.py` for direct use of Gaia's valid single-line visits. Neither 105 source has valid single-line measurements. For STI 2097 the model for A improves median absolute error while giving essentially unchanged cross-validated RMS. For B it changes cross-validated RMS from 99.9 to 85.1 km/s. The fitted systemic velocities of about +4 and +6 km/s have broad uncertainties. These data cannot verify binding.
+
+## Final checks and supplemental observations
+
+Run `python3 verify.py` from this directory to check the archive input hashes, local links, key IDs and selected numerical results. The [all-sky search](../survey/README.md) has its own replay instructions. The cross-checks using a clean copy of this repository are described in [verification](../reports/verification.md).
+
+* [Relative astrometry, velocity controls and drift tests](../reports/orbit-checks.md)
+* [SuperWASP time series](../reports/superwasp.md)
+* [Comparison of the 925 astrometric pairs with the Roulston table](../reports/carbon-pair.md)
+* [Mass and luminosity grids, UV coverage](../reports/carbon-mass.md)
+* [Roman WFI14 observations and both extracted spectra](../reports/roman.md)
