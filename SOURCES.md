@@ -26,3 +26,7 @@ Based on observations collected at the European Southern Observatory under ESO p
 ## Astrometric quadruple catalogue
 
 The [row 591 excerpt](analysis/prior/islam591.csv) is from Md Rashadul Islam (2026), [Wide pairs of astrometric binaries in Gaia DR4, version 2](https://doi.org/10.5281/zenodo.25563402), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [preprint](https://arxiv.org/abs/2612.21015) describes the cuts. The extracted row retains the published values. The cross-match to Roulston et al. is our calculation.
+
+## Earlier time series
+
+[NASA Exoplanet Archive / SuperWASP DR1](https://exoplanetarchive.ipac.caltech.edu/docs/SuperWASPMission.html) provides both time series and their [processing notes](https://exoplanetarchive.ipac.caltech.edu/docs/SuperWASPProcessing.html). The [reanalysis](reports/superwasp.md) links to the original tables.

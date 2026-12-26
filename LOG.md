@@ -61,3 +61,7 @@ Using [81 nearly simultaneous measurements](reports/orbit-checks.md), subtractin
 ## 2026-12-26 UTC · Last three fields in the extended sample
 
 [Further TESS tests](reports/resolved-pairs.md) localized two signals for the known SkyDex case and show strong alternating eclipse depths for both sources in row 221. The faint first component in row 222 is a less reliable case. Row 220 has only 11 valid velocities on one component. The swapped and correct periods give similar errors. Repeated SIMBAD service failures on these fields do not count as negative results.
+
+## 2026-12-26 UTC · Two older SuperWASP light curves
+
+[SuperWASP](reports/superwasp.md) gives 7,230 measurements of ES 1056 and 8,796 around TIC 89062612. Both periods occur in each blended field. For ES 1056 the result survives use of original fluxes and randomized observing nights. Camera-to-camera timing differences exceed the predicted delay from the proposed fifth star. Both TIC signals are weak in the original fluxes. The other three field searches returned valid empty tables.
