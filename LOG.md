@@ -73,3 +73,7 @@ The [carbon dwarf mass test](reports/carbon-mass.md) gives 0.58 solar masses for
 ## 2026-12-26 UTC · Two infrared spectra in Roman commissioning data
 
 We recovered [separate traces](reports/roman.md) in the 149 s WFI14 prism exposure on November 12. Their central columns differ by 0.21 and 0.24 pixel from predictions using other field sources. Four field controls were serious mismatches. Some central pixels in every spectral row carry jump flags. The signal survives a check on the unflagged wings. We retain the count profiles with an approximate wavelength scale and make no abundance or white-dwarf claim from them.
+
+## 26 December 2026 · public baseline and follow-up plan
+
+[GitHub v1.0.0](https://github.com/WillyNilsson/stellar-systems-lab/releases/tag/v1.0.0) is commit 26e8be6f82afce7ecb59aae54cc3b8ac3d79dd3b. The published [Zenodo copy](https://doi.org/10.5281/zenodo.25644941) matched the service's reported length and checksum. All 693 files inside matched a local git archive of the commit by SHA-256 after removing the enclosing folder. The [follow-up tests](reports/test-plan.md) start from this baseline.

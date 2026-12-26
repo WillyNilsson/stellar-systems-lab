@@ -2,6 +2,8 @@
 
 **Research snapshot · 26 December 2026 UTC.** Public observations of rare stellar systems, with positive results, failed tests and corrections. This is exploratory, AI-assisted work. No system here is claimed as a first discovery.
 
+**[Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25644941)** · [All archived versions](https://doi.org/10.5281/zenodo.25644940) · [Plan for the next tests](reports/test-plan.md)
+
 ## What held up
 
 | Question | Working assessment | Strongest evidence and main limitation |
