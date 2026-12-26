@@ -1,0 +1,21 @@
+Stellar sequence SHA256 1de2edeec17bb3346e0e4e70b999de5ee29947df38474e64cddb7cfacc164b7f
+Interpolated mean sequence nodes 51 mass range 0.078 1.61
+A G,K,MG,MK,M1,a0AU,f,AMRF [16.1451 13.654   7.1451  4.654   0.6199  1.1855  0.1372  0.6049]
+two-error corner f 0.1036
+  current primary / beta / required mass / MG2 [0.6199 0.     0.5835    nan]
+  current primary / beta / required mass / MG2 [ 0.6199  0.05    0.6789 10.3977]
+  current primary / beta / required mass / MG2 [0.6199 0.1    0.7891 9.6451]
+  current primary / beta / required mass / MG2 [0.6199 0.2    1.0694 8.8925]
+  normal companions / max f / mass each / beta [1.     0.0281 0.37   0.0689]
+  normal companions / max f / mass each / beta [2.     0.0923 0.3528 0.121 ]
+  normal companions / max f / mass each / beta [3.     0.1599 0.3176 0.139 ]
+B G,K,MG,MK,M1,a0AU,f,AMRF [1.67289e+01 1.38850e+01 7.77700e+00 4.93310e+00 5.93000e-01 7.08600e-01
+ 1.64000e-02 3.02200e-01]
+two-error corner f 0.0077
+  current primary / beta / required mass / MG2 [0.593  0.     0.2214    nan]
+  current primary / beta / required mass / MG2 [ 0.593   0.05    0.2742 11.0296]
+  current primary / beta / required mass / MG2 [ 0.593   0.1     0.3341 10.277 ]
+  current primary / beta / required mass / MG2 [0.593  0.2    0.4811 9.5244]
+  normal companions / max f / mass each / beta [1.     0.0176 0.3447 0.1018]
+  normal companions / max f / mass each / beta [2.     0.0547 0.2945 0.1394]
+  normal companions / max f / mass each / beta [3.     0.0932 0.2107 0.0922]

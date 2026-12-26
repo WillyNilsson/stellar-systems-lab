@@ -65,3 +65,7 @@ Using [81 nearly simultaneous measurements](reports/orbit-checks.md), subtractin
 ## 2026-12-26 UTC · Two older SuperWASP light curves
 
 [SuperWASP](reports/superwasp.md) gives 7,230 measurements of ES 1056 and 8,796 around TIC 89062612. Both periods occur in each blended field. For ES 1056 the result survives use of original fluxes and randomized observing nights. Camera-to-camera timing differences exceed the predicted delay from the proposed fifth star. Both TIC signals are weak in the original fluxes. The other three field searches returned valid empty tables.
+
+## 2026-12-26 UTC · Dark companion model and archive coverage
+
+The [carbon dwarf mass test](reports/carbon-mass.md) gives 0.58 solar masses for a dark companion at the assumed primary mass. A single ordinary star on the adopted sequence falls short of the observed photocentre motion. A more complex multiple or changed luminosity assumptions could mimic it. The GALEX catalogue gap does not rule out a hot companion. MAST also returned a Roman commissioning record for this field, checked separately on the detector.

@@ -1,0 +1,270 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T01:08:02 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T01:08:02	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F335%2Fgalex_ais%2CII%2F312%2Fais%2CII%2F312%2Fmis%2CII%2F379%2Fgalex_ais&-c=128.868508+-13.059025&-c.rs=180&-out.max=10&-sort=_r&-out.add=_r&-out.all	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=3	
+#  3 catalogues with potential matches were examined.
+#
+#INFO	-c=128.868508-13.059025,rs=180.	
+#Constraint -out.all
+
+#RESOURCE=yCat_2335
+#Name: II/335
+#Title: Revised catalog of GALEX UV sources (GUVcat_AIS GR6+7) (Bianchi+ 2017)
+#INFO	ivoid=ivo://cds.vizier/ii/335	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/335	    IVOID of underlying data collection
+#INFO	creator=Bianchi L.	    First author or institution
+#INFO	cites=bibcode:2017ApJS..230...24B	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/335	    Dataset landing page
+#INFO	publication_date=2023-12-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_335_galex_ais:
+#Name: II/335/galex_ais
+#Title: the revised GALEX catalog of UV sources (GUVcat_AIS) from GR6+7 (82,992,086 sources)
+#Column	_r	(F7.3)	Distance from center (128.868508-13.059025)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Source's right ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Source's declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Name	(a22)	GALEX identifier in JHHMMSS.s+DDMMSS format; column added by CDS	[ucd=meta.id]
+#Column	objid	(I19)	GALEX identifier for the source (objid)	[ucd=meta.id;meta.main]
+#Column	phID	(I19)	Pointer to photoExtract Table (id of original observation on which the measurement was taken) (photoextractid)	[ucd=meta.id]
+#Column	Cat	(A3)	Survey type (always "AIS" = All-sky Imaging Survey) (mpstype)	[ucd=meta.id;meta.dataset]
+#Column	RAfdeg	(F10.6)	RA of center of field (avaspra)	[ucd=pos.eq.ra]
+#Column	DEfdeg	(F10.6)	DE of center of field (avaspdec)	[ucd=pos.eq.dec]
+#Column	FUVexp	(F6.2)	[30/709] FUV exposure time	[ucd=time.duration;obs.exposure]
+#Column	NUVexp	(F7.2)	[30/1134] NUV exposure time	[ucd=time.duration;obs.exposure]
+#Column	GLON	(F8.4)	Galactic longitude	[ucd=pos.galactic.lon]
+#Column	GLAT	(F8.4)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	tile	(I5)	[50000/50491] Tile number (tilenum)	[ucd=obs.field]
+#Column	img	(I4)	[33/3172] Image number (img)	[ucd=meta.id]
+#Column	sv	(I2)	[1/99] Number of subvisit if exposure was divided (subvisit)	[ucd=meta.id]
+#Column	r.fov	(F9.6)	[/0.6] Distance of source from center of the field (fov_radius)	[ucd=pos.angDistance]
+#Column	Obs	(I1)	[1] Observation type (1=multi) (type)	[ucd=meta.note]
+#Column	b	(I1)	[1/3] bands: 1=NUV, 2=FUV, 3=both (band)	[ucd=meta.code]
+#Column	E(B-V)	(F7.4)	[0.0007/0.5] E(B-V) Galactic Reddening (from Schlegel+ 1998ApJ...500..525S maps) (E_bv)	[ucd=phot.color.excess]
+#Column	Sp?	(I1)	[0/1] 1 if a spectrum exists (istherespectrum)	[ucd=meta.code]
+#Column	chkf	(I1)	[0/1] Astrometry check type (chkobj_type)	[ucd=meta.code]
+#Column	FUVmag	(F7.4)	[10.6/23.8]? GALEX FUV calibrated magnitude in AB system (fuv_mag)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUVmag	(F7.4)	[0.001/0.6]? FUV mag error (fuv_magerr)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUVmag	(F7.4)	[9.6/24.5] GALEX NUV calibrated magnitude in AB system (nuv_mag)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUVmag	(F7.4)	[0.0007/0.5] NUV mag error (nuv_magerr)	[ucd=stat.error;phot.mag]
+#Column	FUV.a	(F7.4)	[-8.2/5]? FUV Kron-like elliptical aperture magnitude (fuv_mag_auto)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.a	(F7.4)	[0.001/0.6]? FUV RMS error for AUTO magnitude (fuv_magerr_auto)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUV.a	(F8.4)	[-10.5/4.4] NUV Kron-like elliptical aperture magnitude (nuv_mag_auto)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUV.a	(F7.4)	[0.0007/0.5] NUV RMS error for AUTO magnitude (nuv_magerr_auto)	[ucd=stat.error]
+#Column	FUV.4	(F7.4)	[-7.2/99]? FUV mag aperture (8 pix diameter) (fuv_mag_aper_4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.4	(F9.4)	[0.002/4911]? FUV mag aperture error (8 pix diameter) (fuv_magerr_aper_4)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUV.4	(F7.4)	[-7.5/99] NUV mag aperture (8 pix diameter) (nuv_mag_aper_4)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUV.4	(F9.4)	[0.001/2559] NUV mag aperture error (8 pix diameter) (nuv_magerr_aper_4)	[ucd=stat.error]
+#Column	FUV.6	(F7.4)	[-7.4/99]? FUV mag aperture (17 pix diameter) (fuv_mag_aper_6)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.6	(F10.4)	[0.001/37286]? FUV mag aperture error (17 pix diameter) (fuv_magerr_aper_6)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUV.6	(F7.4)	[-8.3/99] NUV mag aperture (17 pix diameter) (nuv_mag_aper_6)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUV.6	(F13.4)	[0.001/15473111] NUV mag aperture error (17 pix diameter) (nuv_magerr_aper_6)	[ucd=stat.error]
+#Column	Fafl	(I3)	[0/416]? FUV artifact flag (logical OR near source) (fuv_artifact)	[ucd=meta.code]
+#Column	Nafl	(I3)	[0/913] NUV artifact flag (logical OR near source) (nuv_artifact)	[ucd=meta.code]
+#Column	Fexf	(I2)	[0/19]? Extraction flags for FUV band (fuv_flags)	[ucd=meta.code]
+#Column	Nexf	(I2)	[0/51] Extraction flags for NUV band (nuv_flags)	[ucd=meta.code]
+#Column	Fflux	(F12.5)	[1/201899]? FUV calibrated flux (fuv_flux)	[ucd=phot.flux;em.UV]
+#Column	e_Fflux	(F11.5)	[0.5/18719]? FUV flux error (fuv_fluxerr)	[ucd=stat.error]
+#Column	Nflux	(F12.5)	[0.6/202886] NUV calibrated flux (nuv_flux)	[ucd=phot.flux;em.UV]
+#Column	e_Nflux	(F10.5)	[0.2/3649] NUV flux error (nuv_fluxerr)	[ucd=stat.error]
+#Column	FXpos	(F7.2)	? Source position in FUV image along x (fuv_x_image)	[ucd=pos.cartesian.x;instr.det]
+#Column	FYpos	(F7.2)	? Source position in UV image along y (fuv_y_image)	[ucd=pos.cartesian.y;instr.det]
+#Column	NXpos	(F7.2)	Source position in NUV image along x (nuv_x_image)	[ucd=pos.cartesian.x;instr.det]
+#Column	NYpos	(F7.2)	Source position in NUV image along y (nuv_y_image)	[ucd=pos.cartesian.y;instr.det]
+#Column	Fima	(F8.3)	? Source FWHM in FUV assuming a gaussian core (fuv_fwhm_image)	[ucd=phys.angSize]
+#Column	Nima	(F7.3)	Source FWHM in NUV assuming a gaussian core (nuv_fwhm_image)	[ucd=phys.angSize]
+#Column	Fr	(F9.6)	[-0.2/0.3]? Source FWHM in FUV assuming a gaussian core (fuv_fwhm_world)	[ucd=phys.angSize]
+#Column	Nr	(F9.6)	[-0.1/0.5] Source FWHM in NUV assuming a gaussian core (nuv_fwhm_world)	[ucd=phys.angSize]
+#Column	nS/G	(F7.4)	Star/galaxy classifier from NUV (nuv_class_star)	[ucd=src.class.starGalaxy]
+#Column	fS/G	(F7.4)	? Star/galaxy classifier from FUV (fuv_class_star)	[ucd=src.class.starGalaxy]
+#Column	nell	(F7.4)	1-b/a in NUV (nuv_ellipticity)	[ucd=src.ellipticity]
+#Column	fell	(F7.4)	? 1-b/a in FUV (fuv_ellipticity)	[ucd=src.ellipticity]
+#Column	nPA	(F6.2)	Position angle in NUV (nuv_theta_j2000)	[ucd=pos.posAng]
+#Column	e_nPA	(F6.2)	[-90/] Position angle error in NUV (nuv_errtheta_j2000)	[ucd=stat.error]
+#Column	fPA	(F6.2)	? Position angle in FUV (fuv_theta_j2000)	[ucd=pos.posAng]
+#Column	e_fPA	(F6.2)	[-90/]? Position angle error in FUV (fuv_errtheta_j2000)	[ucd=stat.error]
+#Column	Fnr	(E8.1)	[/965]? FUV FWHM IMAGE value from -fd-ncat.fits (fuv_ncat_fwhm_image) (4)	[ucd=phys.angSize]
+#Column	F3r	(E8.1)	[/1.98E7]? FUV flux radius (fuv_ncat_flux_rad_3) (4)	[ucd=phys.angSize;src]
+#Column	Nar	(F8.5)	[3.5/13.2] Kron apertures in units of a or b (nuv_kron_radius)	[ucd=phys.angSize;src]
+#Column	Narms	(F9.6)	[0.0002/0.1] Profile RMS along major axis (nuv_a_world)	[ucd=phys.angSize.smajAxis]
+#Column	Nbrms	(F9.6)	[0.00004/0.06] Profile RMS along minor axis (nuv_b_world)	[ucd=phys.angSize.sminAxis]
+#Column	Far	(F8.5)	[3.5/11]? Kron apertures in units of a or b (fuv_kron_radius)	[ucd=phys.angSize;src]
+#Column	Farms	(F9.6)	[0.0002/0.06]? Profile RMS along major axis (fuv_a_world)	[ucd=phys.angSize.smajAxis]
+#Column	Fbrms	(F9.6)	[0.0001/0.03]? Profile RMS along minor axis (fuv_b_world)	[ucd=phys.angSize.sminAxis]
+#Column	NUVw	(F5.1)	[0/964] NUV effective exposure (flat-field response value) at the source position (nuv_weight)	[ucd=time.expo]
+#Column	FUVw	(F5.1)	[0/700] FUV effective exposure (fuv_weight)	[ucd=time.expo]
+#Column	Prob	(D12.5)	? Probability of the FUVxNUV match (prob)	[ucd=stat.probability]
+#Column	Sep	(F5.2)	[0/7.1]? Separation between FUV and NUV position of the source in the same observation (sep)	[ucd=pos.angDistance]
+#Column	Nerr	(F5.2)	[0.4/3.3] Position error of the source in the NUV image (nuv_poserr)	[ucd=stat.error;pos]
+#Column	Ferr	(F5.2)	[0.4/2.4]? Position error of the source in the FUV image (fuv_poserr)	[ucd=stat.error;pos]
+#Column	Ierr	(F5.2)	[0.4/3.4]? Inter-band position error (ib_poserr)	[ucd=stat.error;pos]
+#Column	Nperr	(F5.2)	[0.001/2.8] NUV Poisson position error (nuv_pperr)	[ucd=stat.error;pos]
+#Column	Fperr	(F5.2)	[0.001/1.6]? FUV Poisson position error (fuv_pperr)	[ucd=stat.error;pos]
+#Column	CV	(A1)	[CV] Whether the source comes from a coadd or visit (corv)	[ucd=meta.code]
+#Column	G	(I2)	[-1/1] Neighbours rank (grank) (1)	[ucd=meta.note]
+#Column	N	(I2)	[1/12] Number of sources within 2.5", if this is a primary (ngrank)	[ucd=meta.number]
+#Column	primid	(I19)	objid of the primary (only of use for the "plus" catalog) (primgid)	[ucd=meta.id.assoc]
+#Column	groupid	(a239)	objid's of all sources (AIS) within 2.5", concatenated by "+" (groupgid)	[ucd=meta.id.assoc]
+#Column	Gd	(I2)	[-1/1] as for "G" (grank), but based on distance criterion (grankdist) (1)	[ucd=meta.note]
+#Column	Nd	(I2)	[1/12] as for "N" (ngrank), but based on distance criterion (ngrankdist)	[ucd=meta.number]
+#Column	primidd	(I19)	objid of the closest primary, based on distance criterion (primgiddist)	[ucd=meta.id.assoc]
+#Column	groupidd	(a239)	objid's of all sources (AIS) within 2.5", based on distance criterion (groupgiddist)	[ucd=meta.id.assoc]
+#Column	groupTot	(a239)	objid's of all sources within 2.5" (groupgidtot)	[ucd=meta.id.assoc]
+#Column	OName	(a31)	Extended object? (if not: "N") (inlargeobj) (2)	[ucd=meta.id.assoc]
+#Column	Size	(F8.2)	[/38740]? Size of the extended object (largeobjsize) (3)	[ucd=phys.angSize]
+_r	RAJ2000	DEJ2000	Name	objid	phID	Cat	RAfdeg	DEfdeg	FUVexp	NUVexp	GLON	GLAT	tile	img	sv	r.fov	Obs	b	E(B-V)	Sp?	chkf	FUVmag	e_FUVmag	NUVmag	e_NUVmag	FUV.a	e_FUV.a	NUV.a	e_NUV.a	FUV.4	e_FUV.4	NUV.4	e_NUV.4	FUV.6	e_FUV.6	NUV.6	e_NUV.6	Fafl	Nafl	Fexf	Nexf	Fflux	e_Fflux	Nflux	e_Nflux	FXpos	FYpos	NXpos	NYpos	Fima	Nima	Fr	Nr	nS/G	fS/G	nell	fell	nPA	e_nPA	fPA	e_fPA	Fnr	F3r	Nar	Narms	Nbrms	Far	Farms	Fbrms	NUVw	FUVw	Prob	Sep	Nerr	Ferr	Ierr	Nperr	Fperr	CV	G	N	primid	groupid	Gd	Nd	primidd	groupidd	groupTot	OName	Size
+arcsec	deg	deg	 	 	 	 	deg	deg	s	s	deg	deg	 	 	 	deg	 	 	mag	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	 	uJy	uJy	uJy	uJy	pix	pix	pix	pix	pix	pix	deg	deg	 	 	 	 	deg	deg	deg	deg	pix	pix	 	deg	deg	 	deg	deg	s	s	 	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	 	 	 	 	 	 	 	 	 	 	 	pix
+-------	----------	----------	----------------------	-------------------	-------------------	---	----------	----------	------	-------	--------	--------	-----	----	--	---------	-	-	-------	-	-	-------	-------	-------	-------	-------	-------	--------	-------	-------	---------	-------	---------	-------	----------	-------	-------------	---	---	--	--	------------	-----------	------------	----------	-------	-------	-------	-------	--------	-------	---------	---------	-------	-------	-------	-------	------	------	------	------	--------	--------	--------	---------	---------	--------	---------	---------	-----	-----	------------	-----	-----	-----	-----	-----	-----	-	--	--	-------------------	-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	--	--	-------------------	-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	-------------------------------	--------
+ 31.134	128.864460	-13.051328	GALEX J083527.4-130304	6378163808079189642	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2549	 16.0911	50206	2145	67	 0.524838	1	1	 0.0558	0	0	       	       	21.5936	 0.2931	       	       	  1.5136	 0.2931	       	         	 1.7178	   0.2914	       	          	 1.6901	       0.4761	256	  1	 0	 0	            	           	     8.36656	   2.25816	       	       	1526.34	3067.17	        	  7.888	         	 0.003287	 0.9778	 0.0000	 0.5198	       	 38.63	 39.91	      	      	 9.8e+00	        	 3.50000	 0.000984	 0.000473	        	         	         	162.2	161.2	            	     	 1.08	     	     	 0.49	     	C	 0	 1	6378163808079190016	6378163808079189642                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189642                                                                                                                                                                                                                            	6378163808079189642                                                                                                                                                                                                                            	N                              	
+ 52.982	128.853920	-13.062854	GALEX J083524.9-130346	6378163808081286765	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2589	 16.0761	50206	2145	67	 0.510526	1	3	 0.0558	0	0	20.9374	 0.2566	20.5132	 0.1599	 2.1174	 0.2566	  0.4332	 0.1599	 2.3060	   0.2694	 0.7767	   0.1533	 2.0758	    0.2897	 0.4719	       0.1736	  0	  1	 0	 0	    15.31270	    3.61778	    22.63120	   3.33279	1550.87	3039.74	1551.00	3039.52	  10.557	 13.847	 0.004399	 0.005769	 0.1930	 0.9792	 0.1327	 0.4022	-41.55	-35.19	 45.08	 45.04	 1.4e+01	 4.7e+00	 3.50000	 0.001033	 0.000896	 3.72147	 0.000950	 0.000568	162.0	163.3	 9.23211e-01	 0.48	 0.75	 1.35	 1.20	 0.33	 0.30	C	 0	 1	6378163808081287168	6378163808081286765                                                                                                                                                                                                                            	 0	 1	6378163808081287168	6378163808081286765                                                                                                                                                                                                                            	6378163808081286765                                                                                                                                                                                                                            	N                              	
+ 57.650	128.865119	-13.074695	GALEX J083527.6-130428	6378163808079189421	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2755	 16.0786	50206	2145	67	 0.503175	1	1	 0.0573	0	0	       	       	20.2336	 0.1212	       	       	  0.1536	 0.1212	       	         	 0.2575	   0.1122	       	          	 0.2107	       0.1451	  0	  5	 0	 0	            	           	    29.27960	   3.26847	       	       	1524.84	3011.08	        	  6.636	         	 0.002765	 0.9823	 0.0000	 0.2616	       	 68.73	 75.82	      	      	 1.1e+01	 1.9e+01	 3.50000	 0.000929	 0.000686	        	         	         	160.5	168.0	            	     	 0.58	     	     	 0.19	     	C	 0	 1	6378163808079188992	6378163808079189421                                                                                                                                                                                                                            	 0	 1	6378163808079188992	6378163808079189421                                                                                                                                                                                                                            	6378163808079189421                                                                                                                                                                                                                            	N                              	
+ 59.762	128.884528	-13.064686	GALEX J083532.2-130352	6378163808079189888	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2777	 16.0999	50206	2145	67	 0.519483	1	1	 0.0558	0	0	       	       	21.9607	 0.4236	       	       	  1.8807	 0.4236	       	         	 2.1865	   0.4014	       	          	 1.7238	       0.4891	  0	  5	 0	 0	            	           	     5.96629	   2.32710	       	       	1479.44	3035.07	        	  7.969	         	 0.003320	 0.9851	 0.0000	 0.4888	       	-43.17	-42.87	      	      	 8.0e+00	 3.0e+00	 4.76705	 0.000777	 0.000397	        	         	         	160.8	164.5	            	     	 1.67	     	     	 0.67	     	C	 0	 1	6378163808079190016	6378163808079189888                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189888                                                                                                                                                                                                                            	6378163808079189888                                                                                                                                                                                                                            	N                              	
+ 83.123	128.891873	-13.062911	GALEX J083534.0-130346	6378163808081286814	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2803	 16.1069	50206	2145	67	 0.523898	1	3	 0.0575	0	1	22.2851	 0.4634	17.6915	 0.0300	 3.4651	 0.4634	 -2.3885	 0.0300	 3.4294	   0.5276	-2.2364	   0.0321	 3.0366	    0.5832	-2.3935	       0.0302	  0	261	 0	 0	     4.42547	    1.88816	   304.36200	   8.40161	1461.69	3037.72	1462.27	3039.32	   4.009	  3.775	 0.001670	 0.001573	 0.9844	 0.9586	 0.0979	 0.1370	 27.43	 15.45	 71.54	 71.47	 1.4e+01	 6.5e+00	 3.50000	 0.001023	 0.000923	 3.50000	 0.000413	 0.000356	161.9	165.7	 5.85169e-02	 2.67	 0.47	 1.42	 1.12	 0.05	 0.33	C	 0	 1	6378163808081287168	6378163808081286814                                                                                                                                                                                                                            	 0	 1	6378163808081287168	6378163808081286814                                                                                                                                                                                                                            	6378163808081286814                                                                                                                                                                                                                            	N                              	
+ 86.111	128.847215	-13.070938	GALEX J083523.3-130415	6378163808079189585	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2622	 16.0662	50206	2145	67	 0.500745	1	1	 0.0573	0	0	       	       	21.1828	 0.2229	       	       	  1.1028	 0.2229	       	         	 1.4499	   0.2410	       	          	 1.1040	       0.2896	256	  1	 0	 0	            	           	    12.21490	   2.50724	       	       	1566.69	3020.13	        	  8.457	         	 0.003524	 0.9754	 0.0000	 0.4449	       	-69.36	-68.57	      	      	 1.1e+01	 1.9e+01	 3.50000	 0.000982	 0.000545	        	         	         	161.7	147.2	            	     	 0.92	     	     	 0.43	     	C	 0	 1	6378163808079190016	6378163808079189585                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189585                                                                                                                                                                                                                            	6378163808079189585                                                                                                                                                                                                                            	N                              	
+ 93.679	128.870912	-13.084941	GALEX J083529.0-130505	6378163808079189567	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2876	 16.0777	50206	2145	67	 0.495710	1	1	 0.0573	0	0	       	       	21.7134	 0.2849	       	       	  1.6334	 0.2849	       	         	 1.7157	   0.2763	       	          	 2.0551	       0.6573	  0	  1	 0	 0	            	           	     7.49280	   1.96538	       	       	1511.31	2986.48	        	  5.895	         	 0.002456	 0.9699	 0.0000	 0.1769	       	 35.15	 33.02	      	      	 8.4e+00	 2.9e+00	 3.50000	 0.000644	 0.000530	        	         	         	161.6	169.4	            	     	 0.91	     	     	 0.42	     	C	 0	 1	6378163808079190016	6378163808079189567                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189567                                                                                                                                                                                                                            	6378163808079189567                                                                                                                                                                                                                            	N                              	
+ 99.973	128.880786	-13.033963	GALEX J083531.3-130202	6378163808079189892	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2490	 16.1139	50206	2145	67	 0.546672	1	1	 0.0558	0	0	       	       	19.5630	 0.0840	       	       	 -0.5170	 0.0840	       	         	-0.2505	   0.0859	       	          	-0.5153	       0.0874	256	  1	 0	 0	            	           	    54.29960	   4.19829	       	       	1488.13	3108.82	        	  7.195	         	 0.002998	 0.7544	 0.0000	 0.2331	       	 45.75	 42.55	      	      	 1.4e+01	 8.5e+00	 3.50000	 0.001099	 0.000843	        	         	         	161.1	165.3	            	     	 0.56	     	     	 0.17	     	C	 0	 1	6378163808079190016	6378163808079189892                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189892                                                                                                                                                                                                                            	6378163808079189892                                                                                                                                                                                                                            	N                              	
+106.868	128.852945	-13.033503	GALEX J083524.7-130200	6378163808079189688	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2330	 16.0916	50206	2145	67	 0.538005	1	1	 0.0536	0	0	       	       	20.3257	 0.1318	       	       	  0.2457	 0.1318	       	         	 0.3391	   0.1170	       	          	 0.2474	       0.1486	  0	 17	 0	 0	            	           	    26.89810	   3.26459	       	       	1553.23	3109.97	        	  7.764	         	 0.003235	 0.9474	 0.0000	 0.1384	       	 36.14	 38.93	      	      	 2.4e+00	 2.1e+01	 3.50000	 0.000909	 0.000783	        	         	         	160.9	171.9	            	     	 0.60	     	     	 0.22	     	C	 0	 1	6378163808079190016	6378163808079189688                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189688                                                                                                                                                                                                                            	6378163808079189688                                                                                                                                                                                                                            	N                              	
+113.181	128.893534	-13.078878	GALEX J083534.4-130443	6378163808079189539	6378163808078135296	AIS	128.679708	-13.544408	215.00	 215.00	237.2951	 16.0994	50206	2145	67	 0.509917	1	1	 0.0600	0	0	       	       	21.1344	 0.2036	       	       	  1.0544	 0.2036	       	         	 1.1110	   0.1811	       	          	 1.2050	       0.3126	  0	  1	 0	 0	            	           	    12.77100	   2.39398	       	       	1458.41	3000.99	        	  4.720	         	 0.001967	 0.9801	 0.0000	 0.1100	       	 77.00	 81.17	      	      	 9.7e+00	 6.7e+00	 3.50000	 0.000712	 0.000634	        	         	         	162.4	169.9	            	     	 0.69	     	     	 0.29	     	C	 0	 1	6378163808079190016	6378163808079189539                                                                                                                                                                                                                            	 0	 1	6378163808079190016	6378163808079189539                                                                                                                                                                                                                            	6378163808079189539                                                                                                                                                                                                                            	N                              	
+
+
+#RESOURCE=yCat_2312
+#Name: II/312
+#Title: GALEX-DR5 (GR5) sources from AIS and MIS (Bianchi+ 2011)
+#INFO	ivoid=ivo://cds.vizier/ii/312	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/312	    IVOID of underlying data collection
+#INFO	creator=Bianchi L.	    First author or institution
+#INFO	cites=bibcode:2011Ap&SS.335..161B	    Article or Data origin sources
+#INFO	journal=Ap&S	    Journal name
+#INFO	original_date=2011	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/312	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_312_ais:
+#Name: II/312/ais
+#Title: the AIS (All-sky Imaging Survey) (out of 65,266,291 sources)
+#Column	_r	(F7.3)	Distance from center (128.868508-13.059025)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000) {\fg{DarkGreen}(alpha\_j2000)} (G1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000) {\fg{DarkGreen}(delta\_j2000)} (G1)	[ucd=pos.eq.dec;meta.main]
+#Column	FUV	(F6.3)	? GALEX/FUV calibrated AB magnitude {\fg{DarkGreen}(fuv\_mag)}	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV	(F6.3)	? Mean error on FUV {\fg{DarkGreen}(fuv\_magerr)}	[ucd=stat.error]
+#Column	NUV	(F6.3)	? GALEX/NUV calibrated AB magnitude {\fg{DarkGreen}(nuv\_mag)}	[ucd=phot.mag;em.UV]
+#Column	e_NUV	(F6.3)	? Mean error on NUV {\fg{DarkGreen}(nuv\_magerr)}	[ucd=stat.error]
+#Column	objid	(I19)	Galex Global Object ID (G2)	[ucd=meta.id;meta.main]
+#Column	tile	(I5)	Tile number (16bits)	[ucd=obs.field]
+#Column	img	(I4)	Image number (12bits)	[ucd=meta.id]
+#Column	sv	(I2)	sub-visit number (5bits)	[ucd=meta.id]
+#Column	r.fov	(F9.6)	distance from center of field {\fg{DarkGreen}(fov\_radius)}	[ucd=pos.angDistance]
+#Column	b	(I1)	[1/3] bands: 1=NUV, 2=FUV, 3=both	[ucd=meta.code]
+#Column	E(B-V)	(F6.3)	Galactic reddening inferred from 100um dust emission maps {\fg{DarkGreen}(E\_bv)}	[ucd=phot.color.excess]
+#Column	FUV.b	(F7.3)	? pipeline-chosen "best" raw magnitude in FUV (mag_auto or mag_isocor) {\fg{DarkGreen}(fuv\_mag\_best)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.b	(F6.3)	? Mean error on FUV.b {\fg{DarkGreen}(fuv\_magerr\_best)}	[ucd=stat.error]
+#Column	NUV.b	(F7.3)	? pipeline-chosen "best" NUV raw magnitude (mag_auto or mag_isocor) {\fg{DarkGreen}(nuv\_mag\_best)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.b	(F6.3)	? Mean error on NUV.b {\fg{DarkGreen}(nuv\_magerr\_best)}	[ucd=stat.error]
+#Column	FUV.a	(F7.3)	? FUV Kron-like elliptical aperture raw magnitude {\fg{DarkGreen}(fuv\_mag\_auto)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.a	(F6.3)	? Mean error on FUV.a {\fg{DarkGreen}(fuv\_magerr\_auto)}	[ucd=stat.error]
+#Column	NUV.a	(F7.3)	? NUV Kron-like elliptical aperture raw magnitude {\fg{DarkGreen}(nuv\_mag\_auto)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.a	(F6.3)	? Mean error on NUV.a {\fg{DarkGreen}(nuv\_magerr\_auto)}	[ucd=stat.error]
+#Column	FUV.4	(F7.3)	? FUV raw magnitude in aperture of diameter 8pixels {\fg{DarkGreen}(fuv\_mag\_aper\_4)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.4	(F6.3)	? Mean error on FUV.4 {\fg{DarkGreen}(fuv\_magerr\_aper\_4)}	[ucd=stat.error]
+#Column	NUV.4	(F7.3)	? NUV raw magnitude in aperture of diameter 8pixels {\fg{DarkGreen}(nuv\_mag\_aper\_4)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.4	(F6.3)	? Mean error on NUV.4 {\fg{DarkGreen}(nuv\_magerr\_aper\_4)}	[ucd=stat.error]
+#Column	FUV.6	(F7.3)	? FUV raw magnitude in aperture of diameter 17pixels {\fg{DarkGreen}(fuv\_mag\_aper\_6)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.6	(F6.3)	? Mean error on FUV.6 {\fg{DarkGreen}(fuv\_magerr\_aper\_6)}	[ucd=stat.error]
+#Column	NUV.6	(F7.3)	? FUV raw magnitude in aperture of diameter 17pixels {\fg{DarkGreen}(nuv\_mag\_aper\_6)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.6	(F6.3)	? Mean error on NUV.6 {\fg{DarkGreen}(nuv\_magerr\_aper\_6)}	[ucd=stat.error]
+#Column	Fafl	(I3)	? FUV artifact flag {\fg{DarkGreen}(fuv\_artifact)} (G3)	[ucd=meta.code]
+#Column	Nafl	(I3)	? NUV artifact flag {\fg{DarkGreen}(nuv\_artifact)} (G3)	[ucd=meta.code]
+#Column	Fexf	(I2)	SExtractor extraction flags {\fg{DarkGreen}(fuv\_flags)} (G5)	[ucd=meta.code]
+#Column	Nexf	(I2)	SExtractor extraction flags {\fg{DarkGreen}(nuv\_flags)} (G5)	[ucd=meta.code]
+#Column	Fflux	(E11.4)	? FUV calibrated flux {\fg{DarkGreen}(fuv\_flux)}	[ucd=phot.flux;em.UV]
+#Column	e_Fflux	(E11.4)	? Mean error on Fflux {\fg{DarkGreen}(fuv\_fluxerr)}	[ucd=stat.error]
+#Column	Nflux	(E11.4)	? NUV calibrated flux {\fg{DarkGreen}(nuv\_flux)}	[ucd=phot.flux;em.UV]
+#Column	e_Nflux	(E11.4)	? Mean error on Nflux {\fg{DarkGreen}(nuv\_fluxerr)}	[ucd=stat.error]
+#Column	FXpos	(F8.2)	? object position along x in FUV {\fg{DarkGreen}(fuv\_x\_image)}	[ucd=pos;instr.det]
+#Column	FYpos	(F8.2)	? object position along y in FUV {\fg{DarkGreen}(fuv\_y\_image)}	[ucd=pos;instr.det]
+#Column	NXpos	(F8.2)	? object position along x in NUV {\fg{DarkGreen}(nuv\_x\_image)}	[ucd=pos;instr.det]
+#Column	NYpos	(F8.2)	? object position along y in NUV {\fg{DarkGreen}(nuv\_y\_image)}	[ucd=pos;instr.det]
+#Column	Fima	(F8.3)	? FWHM of FUV image {\fg{DarkGreen}(fuv\_fwhm\_image)}	[ucd=phys.angSize;obs.image]
+#Column	Nima	(F8.3)	? FWHM of NUV image {\fg{DarkGreen}(nuv\_fwhm\_image)}	[ucd=phys.angSize;obs.image]
+#Column	Fr	(F7.2)	? Size of FUV source {\fg{DarkGreen}(fuv\_fwhm\_world)}	[ucd=phys.angSize]
+#Column	Nr	(F7.2)	? Size of NUV source {\fg{DarkGreen}(nuv\_fwhm\_world)}	[ucd=phys.angSize]
+#Column	phID	(a20)	Pointer to photoExtract Table (photoextractid)	[ucd=meta.id]
+#Column	fRAdeg	(F10.6)	Field center RA (avaspra)	[ucd=pos.eq.ra]
+#Column	fDEdeg	(F10.6)	Field center Declination (avaspdec)	[ucd=pos.eq.dec]
+_r	RAJ2000	DEJ2000	FUV	e_FUV	NUV	e_NUV	objid	tile	img	sv	r.fov	b	E(B-V)	FUV.b	e_FUV.b	NUV.b	e_NUV.b	FUV.a	e_FUV.a	NUV.a	e_NUV.a	FUV.4	e_FUV.4	NUV.4	e_NUV.4	FUV.6	e_FUV.6	NUV.6	e_NUV.6	Fafl	Nafl	Fexf	Nexf	Fflux	e_Fflux	Nflux	e_Nflux	FXpos	FYpos	NXpos	NYpos	Fima	Nima	Fr	Nr	phID	fRAdeg	fDEdeg
+arcsec	deg	deg	mag	mag	mag	mag	 	 	 	 	deg	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	 	uJy	uJy	uJy	uJy	pix	pix	pix	pix	pix	pix	arcsec	arcsec	 	deg	deg
+-------	----------	----------	------	------	------	------	-------------------	-----	----	--	---------	-	------	-------	------	-------	------	-------	------	-------	------	-------	------	-------	------	-------	------	-------	------	---	---	--	--	-----------	-----------	-----------	-----------	--------	--------	--------	--------	--------	--------	-------	-------	--------------------	----------	----------
+ 52.485	128.854059	-13.062825	      	      	20.922	 0.314	6378163808074994054	50206	2145	67	 0.498724	1	 0.056	       	      	  0.842	 0.314	       	      	  0.842	 0.314	       	      	  0.995	 0.300	       	      	  1.169	 0.538	  0	  1	 0	 0	           	           	 1.5498e+01	 4.4855e+00	        	        	 1550.67	 3039.59	        	  10.404	       	  15.61	6378163808073940992 	128.689280	-13.535065
+ 58.207	128.865303	-13.074889	      	      	20.247	 0.194	6378163808074994018	50206	2145	67	 0.491024	1	 0.057	       	      	  0.167	 0.194	       	      	  0.167	 0.194	       	      	  0.211	 0.179	       	      	  0.351	 0.284	  0	  1	 0	 0	           	           	 2.8855e+01	 5.1594e+00	        	        	 1524.40	 3010.62	        	   9.742	       	  14.61	6378163808073940992 	128.689280	-13.535065
+ 87.335	128.846938	-13.071151	      	      	21.176	 0.353	6378163808074993948	50206	2145	67	 0.488627	1	 0.057	       	      	  1.096	 0.353	       	      	  1.096	 0.353	       	      	  1.273	 0.353	       	      	  1.096	 0.507	  0	  0	 0	 0	           	           	 1.2264e+01	 3.9903e+00	        	        	 1567.34	 3019.62	        	   8.786	       	  13.18	6378163808073940992 	128.689280	-13.535065
+113.393	128.893456	-13.079064	      	      	20.453	 0.226	6378163808074994165	50206	2145	67	 0.497409	1	 0.060	       	      	  0.373	 0.226	       	      	  0.373	 0.226	       	      	  0.577	 0.231	       	      	  0.626	 0.349	  0	  1	 0	 0	           	           	 2.3865e+01	 4.9665e+00	        	        	 1458.60	 3000.55	        	   8.791	       	  13.19	6378163808073940992 	128.689280	-13.535065
+125.949	128.881035	-13.091814	      	      	19.230	 0.108	6378163808074994070	50206	2145	67	 0.480928	1	 0.060	       	      	 -0.849	 0.108	       	      	 -0.849	 0.108	       	      	 -0.817	 0.103	       	      	 -0.849	 0.120	  0	  1	 0	 0	           	           	 7.3591e+01	 7.3091e+00	        	        	 1487.66	 2969.97	        	   4.425	       	   6.64	6378163808073940992 	128.689280	-13.535065
+129.940	128.849635	-13.090087	      	      	20.225	 0.211	6378163808074993860	50206	2145	67	 0.471546	1	 0.057	       	      	  0.145	 0.211	       	      	  0.145	 0.211	       	      	  0.283	 0.185	       	      	  0.058	 0.223	  0	  1	 0	 0	           	           	 2.9459e+01	 5.7222e+00	        	        	 1561.06	 2974.16	        	   6.468	       	   9.70	6378163808073940992 	128.689280	-13.535065
+143.319	128.835985	-13.083134	21.463	 0.437	21.631	 0.413	6378163808077091160	50206	2145	67	 0.473944	3	 0.057	  2.642	 0.437	  1.551	 0.413	  2.642	 0.437	  1.551	 0.413	  2.751	 0.509	  1.458	 0.410	  2.659	 0.644	  1.447	 0.681	  0	  0	 0	 0	 9.4663e+00	 3.8131e+00	 8.0654e+00	 3.0675e+00	 1594.20	 2990.69	 1592.96	 2990.87	   3.058	   3.995	   4.59	   4.59	6378163808073940992 	128.689280	-13.535065
+161.134	128.854517	-13.101659	      	      	20.380	 0.216	6378163808074993794	50206	2145	67	 0.462271	1	 0.057	       	      	  0.300	 0.216	       	      	  0.300	 0.216	       	      	  0.309	 0.191	       	      	  0.172	 0.245	  0	  1	 0	 0	           	           	 2.5526e+01	 5.0689e+00	        	        	 1549.66	 2946.38	        	   5.619	       	   8.43	6378163808073940992 	128.689280	-13.535065
+169.657	128.908842	-13.085051	      	      	21.855	 0.467	6378163808074993900	50206	2145	67	 0.498161	1	 0.060	       	      	  1.775	 0.467	       	      	  1.775	 0.467	       	      	  2.038	 0.651	       	      	  3.603	 4.695	  0	  1	 0	 0	           	           	 6.5615e+00	 2.8225e+00	        	        	 1422.64	 2986.15	        	   6.251	       	   9.38	6378163808073940992 	128.689280	-13.535065
+169.883	128.820899	-13.067748	      	      	18.823	 0.087	6378163808074993930	50206	2145	67	 0.484553	1	 0.056	       	      	 -1.256	 0.087	       	      	 -1.256	 0.087	       	      	 -1.107	 0.089	       	      	 -1.250	 0.093	  0	  1	 0	 0	           	           	 1.0705e+02	 8.5915e+00	        	        	 1628.21	 3027.82	        	   4.473	       	   6.71	6378163808073940992 	128.689280	-13.535065
+
+#Table	II_312_mis:
+#Name: II/312/mis
+#Title: the MIS (Medium-depth Imaging Survey) (out of 12,597,912 sources)
+#Column	_r	(F7.3)	Distance from center (128.868508-13.059025)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000) {\fg{DarkGreen}(alpha\_j2000)} (G1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000) {\fg{DarkGreen}(delta\_j2000)} (G1)	[ucd=pos.eq.dec;meta.main]
+#Column	FUV	(F6.3)	? GALEX/FUV calibrated AB magnitude {\fg{DarkGreen}(fuv\_mag)}	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV	(F6.3)	? Mean error on FUV {\fg{DarkGreen}(fuv\_magerr)}	[ucd=stat.error]
+#Column	NUV	(F6.3)	? GALEX/NUV calibrated AB magnitude {\fg{DarkGreen}(nuv\_mag)}	[ucd=phot.mag;em.UV]
+#Column	e_NUV	(F6.3)	? Mean error on NUV {\fg{DarkGreen}(nuv\_magerr)}	[ucd=stat.error]
+#Column	objid	(I19)	Galex Global Object ID (G2)	[ucd=meta.id;meta.main]
+#Column	tile	(I5)	Tile number (16bits)	[ucd=obs.field]
+#Column	img	(I4)	Image number (12bits)	[ucd=meta.id]
+#Column	r.fov	(F9.6)	distance from center of field {\fg{DarkGreen}(fov\_radius)}	[ucd=pos.angDistance]
+#Column	b	(I1)	[1/3] bands: 1=NUV, 2=FUV, 3=both	[ucd=meta.code]
+#Column	E(B-V)	(F6.3)	Galactic reddening inferred from 100um dust emission maps {\fg{DarkGreen}(E\_bv)}	[ucd=phot.color.excess]
+#Column	sp	(A1)	[0/1] 1 if a spectrum exists (istherespectrum)	[ucd=meta.note]
+#Column	FUV.b	(F7.3)	? pipeline-chosen "best" raw magnitude in FUV mag_auto or mag_isocor) {\fg{DarkGreen}(fuv\_mag\_best)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.b	(F6.3)	? Mean error on FUV.b {\fg{DarkGreen}(fuv\_magerr\_best)}	[ucd=stat.error]
+#Column	NUV.b	(F7.3)	? pipeline-chosen "best" NUV raw magnitude (mag_auto or mag_isocor) {\fg{DarkGreen}(nuv\_mag\_best)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.b	(F6.3)	? Mean error on NUV.b {\fg{DarkGreen}(nuv\_magerr\_best)}	[ucd=stat.error]
+#Column	FUV.a	(F7.3)	? FUV Kron-like elliptical aperture raw magnitude {\fg{DarkGreen}(fuv\_mag\_auto)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.a	(F6.3)	? Mean error on FUV.a {\fg{DarkGreen}(fuv\_magerr\_auto)}	[ucd=stat.error]
+#Column	NUV.a	(F7.3)	? NUV Kron-like elliptical aperture raw magnitude {\fg{DarkGreen}(nuv\_mag\_auto)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.a	(F6.3)	? Mean error on NUV.a {\fg{DarkGreen}(nuv\_magerr\_auto)}	[ucd=stat.error]
+#Column	FUV.4	(F7.3)	? FUV raw magnitude in aperture of diameter 8pixels {\fg{DarkGreen}(fuv\_mag\_aper\_4)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.4	(F6.3)	? Mean error on FUV.4 {\fg{DarkGreen}(fuv\_magerr\_aper\_4)}	[ucd=stat.error]
+#Column	NUV.4	(F7.3)	? NUV raw magnitude in aperture of diameter 8pixels {\fg{DarkGreen}(nuv\_mag\_aper\_4)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.4	(F6.3)	? Mean error on NUV.4 {\fg{DarkGreen}(nuv\_magerr\_aper\_4)}	[ucd=stat.error]
+#Column	FUV.6	(F7.3)	? FUV raw magnitude in aperture of diameter 17pixels {\fg{DarkGreen}(fuv\_mag\_aper\_6)} (G4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.6	(F6.3)	? Mean error on FUV.6 {\fg{DarkGreen}(fuv\_magerr\_aper\_6)}	[ucd=stat.error]
+#Column	NUV.6	(F7.3)	? FUV raw magnitude in aperture of diameter 17pixels {\fg{DarkGreen}(nuv\_mag\_aper\_6)} (G4)	[ucd=phot.mag;em.UV]
+#Column	e_NUV.6	(F6.3)	? Mean error on NUV.6 {\fg{DarkGreen}(nuv\_magerr\_aper\_6)}	[ucd=stat.error]
+#Column	Fafl	(I3)	? FUV artifact flag {\fg{DarkGreen}(fuv\_artifact)} (G3)	[ucd=meta.code]
+#Column	Nafl	(I3)	? NUV artifact flag {\fg{DarkGreen}(nuv\_artifact)} (G3)	[ucd=meta.code]
+#Column	Fexf	(I2)	SExtractor extraction flags {\fg{DarkGreen}(fuv\_flags)} (G5)	[ucd=meta.code]
+#Column	Nexf	(I2)	SExtractor extraction flags {\fg{DarkGreen}(nuv\_flags)} (G5)	[ucd=meta.code]
+#Column	Fflux	(E11.4)	? FUV calibrated flux {\fg{DarkGreen}(fuv\_flux)}	[ucd=phot.flux;em.UV]
+#Column	e_Fflux	(E11.4)	? Mean error on Fflux {\fg{DarkGreen}(fuv\_fluxerr)}	[ucd=stat.error]
+#Column	Nflux	(E11.4)	? NUV calibrated flux {\fg{DarkGreen}(nuv\_flux)}	[ucd=phot.flux;em.UV]
+#Column	e_Nflux	(E11.4)	? Mean error on Nflux {\fg{DarkGreen}(nuv\_fluxerr)}	[ucd=stat.error]
+#Column	FXpos	(F8.2)	? object position along x in FUV {\fg{DarkGreen}(fuv\_x\_image)}	[ucd=pos;instr.det]
+#Column	FYpos	(F8.2)	? object position along y in FUV {\fg{DarkGreen}(fuv\_y\_image)}	[ucd=pos;instr.det]
+#Column	NXpos	(F8.2)	? object position along x in NUV {\fg{DarkGreen}(nuv\_x\_image)}	[ucd=pos;instr.det]
+#Column	NYpos	(F8.2)	? object position along y in NUV {\fg{DarkGreen}(nuv\_y\_image)}	[ucd=pos;instr.det]
+#Column	Fima	(F8.3)	? FWHM of FUV image {\fg{DarkGreen}(fuv\_fwhm\_image)}	[ucd=phys.angSize;obs.image]
+#Column	Nima	(F8.3)	? FWHM of NUV image {\fg{DarkGreen}(nuv\_fwhm\_image)}	[ucd=phys.angSize;obs.image]
+#Column	Fr	(F7.2)	? Size of FUV source {\fg{DarkGreen}(fuv\_fwhm\_world)}	[ucd=phys.angSize]
+#Column	Nr	(F7.2)	? Size of NUV source {\fg{DarkGreen}(nuv\_fwhm\_world)}	[ucd=phys.angSize]
+#Column	phID	(a20)	Pointer to photoExtract Table (photoextractid)	[ucd=meta.note]
+#Column	fRAdeg	(F10.6)	Field center RA (avaspra)	[ucd=pos.eq.ra]
+#Column	fDEdeg	(F10.6)	Field center Declination (avaspdec)	[ucd=pos.eq.dec]

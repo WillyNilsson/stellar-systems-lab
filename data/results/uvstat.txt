@@ -1,0 +1,9 @@
+Distinct GALEX field centres returned 3 minimum separation in degrees 0.80435 within 0.65 deg 0
+ex/swiftmastrC1.xml 0
+ex/swiftmastrred.xml 1
+ex/xmmmasterC1.xml 0
+ex/xmmmasterred.xml 0
+ex/galexcone COMPLETE 0 []
+ex/mastC1 COMPLETE 26 [('HLSP', 6), ('PS1', 5), ('ROMAN', 5), ('SDSS', 2), ('TESS', 8)]
+ex/mastES COMPLETE 24 [('GALEX', 2), ('HLSP', 9), ('PS1', 10), ('TESS', 3)]
+ex/mastTIC COMPLETE 44 [('GALEX', 4), ('HLSP', 29), ('PS1', 5), ('TESS', 6)]

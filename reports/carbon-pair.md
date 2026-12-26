@@ -35,7 +35,7 @@ The [El-Badry catalogue](../analysis/q/carbon1el) and [Shariat catalogue](https:
 
 The [three individual DESI velocities](../analysis/ex/rvep_C1B.csv) for B are +8.95, +9.39 and +9.73 km/s over six days in May 2021, each with a pipeline success flag and no RVS warning. The combined value is +10.13 ± 0.40 km/s. These are formal pipeline errors. The three observations cover far too little of a 1,703-day orbit to derive a systemic velocity. With the published orbit and a dark-companion approximation, the two possible sky-orbit orientations give rough systemic values of +8.8 and +11.5 km/s. A's noisy Gaia aggregate of +6.8 ± 13.7 km/s cannot test common motion at sub-km/s precision. The calcium-line search in A and B's Gaia spectra also falls short of a secure velocity determination.
 
-The [NSS masses](../analysis/q/carbon_sm.csv) give a model-based mass near 0.55 solar masses for A's inner companion under negligible companion light. A white dwarf that transferred carbon is plausible. Neither its type nor B's inner companion has been directly identified.
+The [NSS masses](../analysis/q/carbon_sm.csv) give a model-based mass near 0.55 solar masses for A's inner companion under negligible companion light. A white dwarf that transferred carbon is plausible. Neither its type nor B's inner companion has been directly identified. The [companion light test](carbon-mass.md) assesses how easily ordinary stars can reproduce the orbit.
 
 ## Is this already known?
 
