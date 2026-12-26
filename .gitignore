@@ -10,3 +10,7 @@ cache/
 *.log
 
 analysis/figures/
+
+survey/cache/
+survey/rerun/
+survey/figures/

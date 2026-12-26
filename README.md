@@ -38,3 +38,5 @@ Record the result, its limits and its provenance together. Keep unsuccessful tes
 * [TIC 45523745 and the independent eclipse timing test](reports/eclipse-timing.md)
 
 * [Two independent eclipse periods and earlier observations](reports/resolved-pairs.md)
+
+* [All-sky search, 96 pairs and 32 comparison skies](survey/README.md)

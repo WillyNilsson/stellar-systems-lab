@@ -41,3 +41,7 @@ The [TIC 45523745 timing analysis](reports/eclipse-timing.md) now includes two t
 ## 2026-12-26 UTC · Two clocks at separate positions
 
 The [ground and TESS checks](reports/resolved-pairs.md) identify two independent brightness periods in multiple fields. The TIC 89062612 pair has consistent sky motion across two Gaia releases, but the radial velocities need work. STI 2097 has strong alternating minima on both sources and weaker agreement between astrometric releases. The older DR3 period of 0.34979 days for a third candidate fails prediction. ATLAS had already found a value near 0.62 days. A changed Gaia ID concealed a known wide companion in row 212. A successful asynchronous SIMBAD query recovered citations for known multiples, including CzeV 2708.
+
+## 2026-12-26 UTC · All-sky search completed
+
+The [all-sky search](survey/README.md) accounts for 2,392,500 distinct eclipse-candidate IDs. The main-data cut retains 939,931. We found 96 tight pairs with distinct periods and eight corresponding matches across 32 displaced, ordered comparison catalogues. All 4,480 unmatched IDs were recovered in a separate table flagged outside the main catalogue. Adding them yielded no extra tight pairs. Fifty-nine of the 96 match the 5 kpc catalogue by position. SkyDex already discusses the attractive 3.536 / 2.197 day candidate found near the end. An offline rerun reproduced all observed and displaced-pair tables.

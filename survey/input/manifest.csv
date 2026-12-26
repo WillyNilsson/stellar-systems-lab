@@ -1,0 +1,8 @@
+file,bytes,sha256,source
+ebchecksum,192638,7ea4489133a5e85fe80fcb91f7ad7b63eedc271e5757e9e6e8bc6f8ae690abe9,https://cdn.gea.esac.esa.int/Gaia/gdr4/Variability/VariEclipsingBinary/_MD5SUM.txt
+gbmorigs,63,04a21c6c7c273ea176473f25d5fa0257418911ce2bbe2e243fc640582963bf6c,https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/GbmsMultiples/_MD5SUM.txt
+efiles,144148,80cea509eba3c7202c4136c9ea23b294ef2c5afd83c4666be855019005455625,https://cdn.gea.esac.esa.int/Gaia/gdr4/Variability/VariEclipsingBinary/_data_file_sizes.txt
+wide.fits.gz,523916786,fac98a6a24858ce87518d90b955fbc71d782f6c1e5290d1387539229a253d42e,https://zenodo.org/api/records/17957444/files/wide_binaries_5kpc.fits.gz/content
+z5,7034,ca03d4b645f8fbafe4821ab2b3f2ab585ead8fcb29dd3b6d1623114731cfc885,https://zenodo.org/api/records/17957444
+all_source_astrometry.csv,689492,e77f90f17a0dea2c5d6f1a07292ff75a96926f6b1f686841716bda2d3640b44d,https://gea.esac.esa.int/tap-server/tap/async
+gaia_source.csv,96,5429e654aea2483ea69ec8d251bd8f1911cf182fc4edd436377167628f6d86e6,https://gea.esac.esa.int/tap-server/tap/async
