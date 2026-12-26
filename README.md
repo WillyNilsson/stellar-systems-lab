@@ -35,3 +35,4 @@ Record the result, its limits and its provenance together. Keep unsuccessful tes
 * [Reproduction guide](analysis/README.md) and [input manifest](data/provenance.csv)
 
 * [ES 1056 and its velocity tests](reports/ES-1056.md)
+* [TIC 45523745 and the independent eclipse timing test](reports/eclipse-timing.md)

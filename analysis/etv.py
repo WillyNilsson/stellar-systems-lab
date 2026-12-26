@@ -12,6 +12,7 @@ def delay(i,t):
 def getraw(i,n,mode='ap'):
  v=np.load(f'tc/{i}_{n}.npz');t=timeconvert(v['btjd']);pos=v['pos'];j,k=(1,0) if i==86 else (0,1)
  if mode=='ap':s=v['sub']
+ elif mode in v.files:s=v[mode]
  else:
   y,x=np.indices(v['F'].shape[1:])
   d=np.hypot(x-pos[j,0],y-pos[j,1])

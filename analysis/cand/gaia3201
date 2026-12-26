@@ -1,0 +1,82 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-25T23:26:37 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-25T23:26:37	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=0.20098980524123025+%2B65.07094570045304&-c.rs=70&-out.max=1000&-out.all	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.200990+65.070946,rs=70.	
+#Constraint -out.all
+
+#RESOURCE=yCat_1358
+#Name: I/358
+#Title: Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1358....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/358	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1358	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_358_veb:
+#Name: I/358/veb
+#Title: Properties of the eclipsing binaries resulting from the variability analysis (vari_eclipsing_binary)
+#Column	_r	(F6.3)	Distance from center (  0.20098980524+65.07094570045)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Source	(I19)	Unique source identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	SolID	(I18)	Solution Identifier (solution_id)	[ucd=stat.error]
+#Column	Rank	(F11.8)	[0/1] Number between 0 (worst) and 1 (best) (global_ranking)	[ucd=stat.error]
+#Column	TimeRef	(F18.13)	Reference time used for the geometric model fit, JD-2455197.5 (reference_time)	[ucd=stat.error]
+#Column	Freq	(F22.19)	Frequency of geometric model of the eclipsing binary light curve (frequency)	[ucd=src.orbital]
+#Column	e_Freq	(D14.7)	Uncertainty of frequency (frequency_error)	[ucd=stat.error;src.orbital]
+#Column	magModRef	(F10.7)	Magnitude reference level of geometric model (geom_model_reference_level)	[ucd=stat.error]
+#Column	e_magModRef	(D13.6)	Uncertainty of geom Model Reference Level (geom_model_reference_level_error)	[ucd=stat.error;phot.mag;em.opt]
+#Column	PhaseGauss1	(D13.6)	? Phase of the Gaussian 1 component (geom_model_gaussian1_phase)	[ucd=stat.error]
+#Column	e_PhaseGauss1	(D14.7)	? Uncertainty of geom Model Gaussian1 Phase (geom_model_gaussian1_phase_error)	[ucd=stat.error;time.phase]
+#Column	sigPhaseGauss1	(D14.7)	? Standard deviation [phase] of Gaussian 1 component (geom_model_gaussian1_sigma)	[ucd=stat.error]
+#Column	e_sigPhaseGauss1	(D14.7)	? Uncertainty of geom Model Gaussian1 Sigma (geom_model_gaussian1_sigma_error)	[ucd=stat.error]
+#Column	DepthGauss1	(D14.7)	? Magnitude depth of Gaussian 1 component (geom_model_gaussian1_depth)	[ucd=src.var.amplitude]
+#Column	e_DepthGauss1	(D14.7)	? Uncertainty of geom Model Gaussian1 Depth (geom_model_gaussian1_depth_error)	[ucd=stat.error]
+#Column	PhaseGauss2	(D13.6)	? Phase of Gaussian 2 component (geom_model_gaussian2_phase)	[ucd=stat.error]
+#Column	e_PhaseGauss2	(D14.7)	? Uncertainty of geom Model Gaussian2 Phase (geom_model_gaussian2_phase_error)	[ucd=stat.error;time.phase]
+#Column	sigPhaseGauss2	(D14.7)	? Standard deviation [phase] of Gaussian 2 component (geom_model_gaussian2_sigma)	[ucd=stat.error]
+#Column	e_sigPhaseGauss2	(D14.7)	? Uncertainty of geom Model Gaussian2 Sigma (geom_model_gaussian2_sigma_error)	[ucd=stat.error]
+#Column	DepthGauss2	(D13.6)	? Magnitude depth of Gaussian2 component (geom_model_gaussian2_depth)	[ucd=src.var.amplitude]
+#Column	e_DepthGauss2	(D14.7)	? Uncertainty of geom Model Gaussian2 Depth (geom_model_gaussian2_depth_error)	[ucd=stat.error]
+#Column	AmpCHP	(D14.7)	? Amplitude of the cosine component with half the period of the geometric model (geom_model_cosine_half_period_amplitude)	[ucd=src.var.amplitude]
+#Column	e_AmpCHP	(D14.7)	? Uncertainty of geom Model Cosine Half Period Amplitude (geom_model_cosine_half_period_amplitude_error)	[ucd=stat.error]
+#Column	PhaseCHP	(F13.10)	? Reference phase of the cosine component with half the period of the geometric model (geom_model_cosine_half_period_phase)	[ucd=stat.error]
+#Column	e_PhaseCHP	(D14.7)	? Uncertainty of geom Model Cosine Half Period Phase (geom_model_cosine_half_period_phase_error)	[ucd=stat.error;time.phase]
+#Column	ModelType	(a41)	Type of geometrical model of the light curve (model_type) (1)	[ucd=meta.code.class]
+#Column	Nparam	(I1)	[4/9] Number of free parameters of the geometric model (num_model_parameters)	[ucd=stat.fit.param]
+#Column	rchi2	(F15.9)	Reduced Chi2 of the geometrical model fit (reduced_chi2)	[ucd=stat.fit.chi2]
+#Column	PhaseE1	(D13.6)	? Primary eclipse: phase at geometrically deepest point (derived_primary_ecl_phase)	[ucd=stat.error]
+#Column	e_PhaseE1	(D14.7)	? Primary eclipse: uncertainty of derived Primary Ecl Phase (derived_primary_ecl_phase_error)	[ucd=stat.error;time.phase]
+#Column	DurE1	(D14.7)	? Primary eclipse: duration [phase fraction] (derived_primary_ecl_duration)	[ucd=stat.error]
+#Column	e_DurE1	(D14.7)	? Primary eclipse: uncertainty of derived Primary Ecl Duration (derived_primary_ecl_duration_error)	[ucd=stat.error]
+#Column	DepthE1	(F13.10)	? Primary eclipse: depth (derived_primary_ecl_depth)	[ucd=src.var.amplitude]
+#Column	e_DepthE1	(D14.7)	? Primary eclipse: uncertainty of derived Primary Ecl Depth (derived_primary_ecl_depth_error)	[ucd=stat.error]
+#Column	PhaseE2	(D13.6)	? Secondary eclipse: phase at geometrically second deepest point (derived_secondary_ecl_phase)	[ucd=stat.error]
+#Column	e_PhaseE2	(D14.7)	? Secondary eclipse: uncertainty of derived Secondary Ecl Phase (derived_secondary_ecl_phase_error)	[ucd=stat.error;time.phase]
+#Column	DurE2	(D13.6)	? Secondary eclipse: duration [phase fraction] (derived_secondary_ecl_duration)	[ucd=stat.error]
+#Column	e_DurE2	(D14.7)	? Secondary eclipse: uncertainty of derived Secondary Ecl Duration (derived_secondary_ecl_duration_error)	[ucd=stat.error]
+#Column	DepthE2	(D13.6)	? Secondary eclipse: depth (derived_secondary_ecl_depth)	[ucd=src.var.amplitude]
+#Column	e_DepthE2	(D14.7)	? Secondary eclipse: uncertainty of derived Secondary Ecl Depth (derived_secondary_ecl_depth_error)	[ucd=stat.error]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+_r	recno	Source	SolID	Rank	TimeRef	Freq	e_Freq	magModRef	e_magModRef	PhaseGauss1	e_PhaseGauss1	sigPhaseGauss1	e_sigPhaseGauss1	DepthGauss1	e_DepthGauss1	PhaseGauss2	e_PhaseGauss2	sigPhaseGauss2	e_sigPhaseGauss2	DepthGauss2	e_DepthGauss2	AmpCHP	e_AmpCHP	PhaseCHP	e_PhaseCHP	ModelType	Nparam	rchi2	PhaseE1	e_PhaseE1	DurE1	e_DurE1	DepthE1	e_DepthE1	PhaseE2	e_PhaseE2	DurE2	e_DurE2	DepthE2	e_DepthE2	RA_ICRS	DE_ICRS
+arcsec	 	 	 	 	d	d-1	d-1	mag	mag	 	 	 	 	mag	mag	 	 	 	 	mag	mag	mag	mag	 	 	 	 	 	 	 	 	 	mag	mag	 	 	 	 	mag	mag	deg	deg
+------	--------	-------------------	------------------	-----------	------------------	----------------------	--------------	----------	-------------	-------------	--------------	--------------	--------------	--------------	--------------	-------------	--------------	--------------	--------------	-------------	--------------	--------------	--------------	-------------	--------------	-----------------------------------------	-	---------------	-------------	--------------	--------------	--------------	-------------	--------------	-------------	--------------	-------------	--------------	-------------	--------------	---------------	---------------
+ 0.012	 1128435	 432159712402744192	375316653866487564	 0.56569946	2188.9795899116634	 0.3866672083897801926	 1.1385520e-06	12.5796540	 6.121804e-04	 2.945643e-01	 5.9327330e-06	 6.9364593e-03	 9.1152210e-06	 1.2451330e+00	 3.3576390e-04	 6.744642e-01	 5.6100387e-02	 5.4023540e-02	 1.9233022e-02	 1.884951e-02	 2.1957988e-02	              	              	             	              	TWOGAUSSIANS                             	8	  162.801640000	 2.945643e-01	 5.9327330e-06	 3.8844172e-02	 5.1045237e-05	 1.2451330000	 3.3576390e-04	 6.744642e-01	 5.6100387e-02	 3.025318e-01	 1.0770491e-01	 1.884951e-02	 2.1957988e-02	  0.20099740786	+65.07094657002
+13.165	 1128436	 432159716707294464	375316653866487564	 0.50976944	2198.3127792265182	 0.8684186879005442172	 2.3612873e-05	11.5945730	 9.455081e-04	 5.345927e-01	 2.2765538e-02	 6.3324764e-02	 1.6129859e-02	 1.1915383e-02	 3.2522625e-03	 8.300473e-01	 1.2413993e-02	 2.6089773e-03	 6.7061647e-03	 4.257562e-01	 1.0072452e+01	 7.5196675e-03	 1.4012761e-03	 0.8300472500	 1.2413993e-02	TWOGAUSSIANS_WITH_ELLIPSOIDAL_ON_ECLIPSE2	9	   45.930150000	 8.300473e-01	 1.2413993e-02	 1.4610273e-02	 3.7554520e-02	 0.4407957200	 1.0072593e+01	 5.066628e-01	 3.6678260e-02	 3.546187e-01	 9.0327210e-02	 1.378813e-02	 2.5484387e-03	  0.20315035556	+65.06740397674
+

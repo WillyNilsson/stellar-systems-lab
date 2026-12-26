@@ -1,0 +1,64 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-25T23:26:27 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-25T23:26:28	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=80.94105812034461+%2B59.065892300867795&-c.rs=65&-out.max=1000&-out=TIC,RAJ2000,DEJ2000,Tmag,GAIA	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=080.941058+59.065892,rs=65.	
+#Constraint -out=TIC,RAJ2000,DEJ2000,Tmag,GAIA
+
+#RESOURCE=yCat_4039
+#Name: IV/39
+#Title: TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)
+#INFO	ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	creator=Paegert M.	    First author or institution
+#INFO	cites=bibcode:2021arXiv210804778P	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/39	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	IV_39_tic82:
+#Name: IV/39/tic82
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)
+#Column	TIC	(I11)	[1/10005000540] TESS Input Catalog identifier ( ID ) (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F15.11)	Right Ascension (J2000) (ra) (2)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F15.11)	Declination (J2000) (dec) (2)	[ucd=pos.eq.dec;meta.main]
+#Column	Tmag	(F6.3)	[-1.8/27.4] TESS magnitude (9)	[ucd=phot.mag;em.opt]
+#Column	GAIA	(I19)	? GAIA DR2 identifier	[ucd=meta.id]
+TIC	RAJ2000	DEJ2000	Tmag	GAIA
+ 	deg	deg	mag	
+-----------	---------------	---------------	------	-------------------
+  702701541	080.97391938099	+59.06861981673	20.595	 281118911039230336
+  702701538	080.95391885557	+59.05367812064	20.402	 281118876679403648
+  702701545	080.94422406792	+59.06174005052	19.811	 281118945398204032
+  320840577	080.94083812348	+59.06415314725	12.744	 281118945399568896
+  320840581	080.94103153357	+59.06592227441	12.352	 281118941103870336
+  320840575	080.95592082977	+59.06305960557	16.441	 281118906742766592
+  320840589	080.96060257446	+59.07136843941	18.170	 281118975462248320
+  320840567	080.95503071985	+59.05923677815	15.711	 281118911039829632
+  702701537	080.93540000493	+59.04857283604	18.949	 281118872383018752
+  702701543	080.93195677597	+59.06664113004	19.991	 281118941102508416
+  702701544	080.94925042546	+59.06155086424	19.664	 281118945398203648
+  702701547	080.96238164952	+59.07442147094	19.556	 281118979759301504
+  702701542	080.92210747168	+59.05469187756	18.265	 281118941102499200
+  320840564	080.93265062437	+59.05405255376	13.833	 281118876680096000
+  320840568	080.95993883112	+59.05967473681	17.994	 281118911039828736
+  702701551	080.90632208476	+59.06817221164	18.965	 281119044186149120
+  320840571	080.91119766613	+59.06151299288	16.745	 281119048478789120
+  320840582	080.92645168280	+59.06662662502	19.257	 281119151555345920
+  320840587	080.93187057593	+59.07005509037	17.084	 281119147260940288
+  702701557	080.92293352746	+59.07602050067	18.119	 281119151557998720
+  702701558	080.93387781241	+59.08337581896	18.832	 281119220274814592
+  320840600	080.94070518495	+59.08212238408	16.206	 281119151557993856
+  320840599	080.94839634728	+59.08068085826	16.735	 281119185917731840
+

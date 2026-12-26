@@ -2,12 +2,17 @@ from etv import *
 from scipy.interpolate import CubicSpline
 from scipy.optimize import minimize_scalar
 def ap(i,n):
- t,d,pos,coords=raw(i,n)
+ v=np.load(f'tc/{i}_{n}.npz')
  j=1 if i==86 else 0
- y,x=np.indices(d.shape[1:]);r=np.hypot(x-pos[j,0],y-pos[j,1])
- bg=np.nanmedian(d[:,r>4.0],axis=1)
- f=(d[:,r<1.38]-bg[:,None]).sum(axis=1)
- t=timeconvert(corr(i,n,t))
+ if 'raw_ap' in v.files:
+  f=v['raw_ap'];t=timeconvert(v['btjd'])
+ else:
+  t,d,pos,coords=raw(i,n)
+  j=1 if i==86 else 0
+  y,x=np.indices(d.shape[1:]);r=np.hypot(x-pos[j,0],y-pos[j,1])
+  bg=np.nanmedian(d[:,r>4.0],axis=1)
+  f=(d[:,r<1.38]-bg[:,None]).sum(axis=1)
+  t=timeconvert(corr(i,n,t))
  m=model(i,1+j);o=model(i,2-j)
  per=1/m.frequency
  mask=(abs(frac(phase(m,t)-m.derived_primary_ecl_phase))>.062)&(abs(frac(phase(m,t)-m.derived_secondary_ecl_phase))>.062)

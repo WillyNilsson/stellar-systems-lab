@@ -1,0 +1,4 @@
+offset fixed plus, fixed minus, best plus, fraction plus better, scale, scaled RMS [2.403040e+01 2.500259e+02 3.500000e-02 6.050000e-02 1.175800e+00
+ 1.304970e+01]
+offset fixed plus, fixed minus, best plus, fraction plus better, scale, scaled RMS [3.044210e+01 2.522547e+02 3.100000e-02 5.500000e-02 1.205400e+00
+ 1.943950e+01]

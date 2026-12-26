@@ -33,3 +33,7 @@ The 6.635-day orbit predicts the other 19 spectra of ES 1056 B. When we use the 
 ## 2026-12-26 UTC · A stronger carbon lead
 
 The [new carbon pair](reports/carbon-pair.md) combines a published FAST identification, a clean DESI stellar spectrum of the known wide neighbour and two Gaia orbit fits. The primary's period is stable. The neighbour's is sensitive to the time span, and the alleged DESI galaxy classification comes from a record with no accepted exposures. Both adverse results are retained. The [first carbon candidate](reports/carbon-triple.md) lacks FAST confirmation. Of 44 labelled comparisons at similar colour, 42 were already carbon stars before we matched the spectral features.
+
+## 2026-12-26 UTC · TESS timing and an adverse velocity
+
+The [TIC 45523745 timing analysis](reports/eclipse-timing.md) now includes two timing methods, an orbital phase sweep and whole-season prediction tests. The observed data favor the Gaia delay over a constant period. The weaker secondary timing comparison can tie a quadratic trend. The neighbouring binary's velocity remains unresolved. TESS sector 37 fell entirely on collateral detector columns and is excluded.
